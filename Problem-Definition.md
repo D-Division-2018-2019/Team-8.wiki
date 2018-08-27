@@ -20,3 +20,6 @@
 |07|What should be the motion parameters|Establish functions|
 |08|what are the other features that u expect from the robot|Establish functions|
 
+Obtain the information through basic survey and customer interactionand arrive at requirments
+
+

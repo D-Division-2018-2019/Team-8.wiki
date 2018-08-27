@@ -20,9 +20,11 @@ Right from being a toy to act as robot in mars or from being a hobby robot to ac
 
 However the main application  that we thought  was observing the insect life through these  Bots. These Bots in the future could observe the forest as well as help us in understanding behaviors of various animals in that habitat and give us the various required information.
 
+![The Spy Bot.](https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg) The Spy Bot[1].
+
 Now coming to our topic i.e,
 ### **SCORPION BUG BOT**
-The need statement says that the museum requires some kind of an instrument(Bug Bot) that showcases the basic features of the scorpion.Making a Scorpion Bug Bot seems to be a pretty good idea for the museum. In this way they can explain the various  features of the scorpion without hurting the scorpion. But the real problem is developing a good Bot that has least cost and could showcase the features of scorpion.
+The need statement says that the museum requires some kind of an instrument(Bug Bot) that showcases the basic features of the scorpion.Making a Scorpion Bug Bot seems to be a pretty good idea for the museum. In this way they can explain the various  features of the scorpion without hurting the scorpion. But the real problem is developing a good Bot that has least cost and could showcase the features of scorpion.![An example of Robo-scorpion](https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.png)
  
 
 ## **EXISTING SOLUTIONS / OTHER SOLUTIONS**
@@ -92,7 +94,7 @@ Outer body and other ideas:https://kamigamirobots.com/
 
 Bug Bot as helpers;https://phys.org/news/2017-10-robotic-bugs-insects-helpers.html
 
-
+### _IMAGE CITATION_ [1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  [2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.png
 
 
 

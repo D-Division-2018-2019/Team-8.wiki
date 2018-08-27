@@ -36,7 +36,7 @@ However the main application  that we thought  was observing the insect life thr
 |3|Solar Bug Bot|Use of various Electrical Components and processes involved|https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/|
 |4|Simple Scorpion Robot|Use of DC motors; Alignment of legs;Tail|https://youtu.be/AwXZGaMe4m0|
 |5|Karigami robot|Outer body Design|https://youtu.be/hmELQQALcyw|
-|6|The Scorpion Hexa Bot|The claw Mechanism|https://youtu.be/KbliIAJVB9M|
+|6|The Scorpion Hexa Bot|The pedipalps /pincers Mechanism|https://youtu.be/KbliIAJVB9M|
 |7|Scorpion Robotics|Simplest assembly of the bot|https://youtu.be/o0lxxtvFwlg|
 ## **COMPONENTS THAT MIGHT BE USED**
 

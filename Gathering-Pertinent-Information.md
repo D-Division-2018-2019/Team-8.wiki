@@ -11,14 +11,14 @@ _Where are they used ??_
 We (team) discussed through ourselves  about the Bug Bots and got to know various ideas about it. We  searched  through the internet and we learnt some great stuff.
  
 Let me start with, what idea did we(team) had  in the initial period. We thought it as a ROBOT  in the form of an INSECT, which moves in various direction, produces some sound, which has some lights. In short we thought it as a TOY.
-After searching through the internet  we wondered what  crazy stuff’s, this crazy  tiny TOY can does.
+After searching through the internet  we wondered what  crazy stuff’s, this crazy  tiny TOY can do.
 
 These Bug Bots come under SWARM ROBOTICS or  ARTIFICIAL  SWARM INTELLIGENCE wherein it is based on the behavioral-based robotics. The research of the swarm robotics is to study the design of the robots, there physical body  and their controlling behaviours.
 
 Right from being a toy to act as robot in mars or from being a hobby robot to acting as a spy in the Defence these Bug Bots can do anything.   
  Do you think sending a 1 or 2 robots to  Mars or sending thousands  of  these tiny Bug Bots to mars; which one is  better  ?? Consider 2 or 3  Bots fail to work but there  are still many of these which are sent through just one  takeoff. But this is not true in case of normal robots. Also these Bots can be used  as an SPY  in the enemy territory. 
 
-However the main application  that we thought  was observing the insect life through these  Bots. These Bots in the future could observe the forest and give us the various  required information.
+However the main application  that we thought  was observing the insect life through these  Bots. These Bots in the future could observe the forest as well as help us in understanding behaviors of various animals in that habitat and give us the various required information.
  
 
 ## **EXISTING SOLUTIONS / OTHER SOLUTIONS**

@@ -58,7 +58,22 @@ The use of Arduino UNO came from the fact that it can be easily bundled through 
 |-----|------------|------|
 |1|The part of the scorpion that stings, could be made out of waste syringe-end.|https://www.bing.com/images/search?view=detailV2&ccid=PrNJiZ8L&id=F3642A35086C2A446961737EB76B28D04A91AE0F&thid=OIP.PrNJiZ8LlOtPBKfXjPWgSwHaE7&mediaurl=https%3A%2F%2Fs-media-cache-ak0.pinimg.com%2F736x%2Fec%2F58%2F11%2Fec5811378c51e4cc32e782cedacafb17.jpg&exph=490&expw=736&q=diy%20scorpion%20robot&simid=608017932543919718&selectedindex=136&mode=overlay&adlt=demote&shtp=GetUrl&shid=f46395e2-6d73-4088-82c7-7e6367d42dca&form=EX0023&shth=OSH.fwsLCehvcJOetEzWY9s7rw|
 |2|All the legs need not to be given a separate DC motor. But instead a single DC motor can be used with a ligament that connects all the legs on one side of scorpion|Team Discussion|
-|3|
+|3|The official Arduino mobile app can be used to program the scorpion which is a lot simpler and easier to work on.|https://create.arduino.cc/|
+|4|Since Arduino has 6 outputs, it can be alone used as a brain of the Scorpion.|https://store.arduino.cc/usa/arduino-pro-mini|
+|5|We can certainly use IR Sensors to detect enemy presence or to detect the obstacles.|https://www.electronicshub.org/ir-sensor/| 
+
+## **Estimated Cost**
+|S.No.|COMPONENT|COST(Rs)|
+|-----|---------|--------|
+|1|Arduino UNO|600|
+|2|Bluetooth Module|300|
+|3|Outer Body & Misclleaneous|1800|
+|4|DC Motors|400|
+| |Total|3100|
+
+
+On an estimated basis the cost the model would be nearly Rs.3100 to Rs.3600, which is affordable not only for the museums but also for the schools or colleges.
+
 
 
 

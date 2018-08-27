@@ -42,10 +42,10 @@ However the main application  that we thought  was observing the insect life thr
 
 |S.NO|COMPONENTS|WORKING PRINCIPLE|LINKS|
 |----|----------|-----------------|-----|
-|1|ARDUINO UNO|Microcontroller based on Tmega328|
-|2|Bluetooth Module|sending & receiving data in the form of RADIOWAVES|
-|3|DC Motors|Whenever current carrying conductor is placed in a magnetic field it experiences mechanical force|-|
-|4|Rechargable Batteries|Redox Reactions|
+|1|ARDUINO UNO|Microcontroller based on Tmega328|https://www.amazon.in/Uno-ATmega328P-Compatible-ATMEGA16U2-Arduino/dp/B015C7SC5U/ref=sr_1_4?s=industrial&ie=UTF8&qid=1535393454&sr=1-4&keywords=Arduino|
+|2|Bluetooth Module|sending & receiving data in the form of RADIOWAVES|https://www.amazon.in/REES52-Bluetooth-Transceiver-Module-Outputs/dp/B00R95Y0AK|
+|3|DC Motors|Whenever current carrying conductor is placed in a magnetic field it experiences mechanical force|https://www.amazon.in/NTL-National-Multipurpose-Brushed-Applications/dp/B01FW9IHN0/ref=sr_1_4?s=industrial&ie=UTF8&qid=1535393549&sr=1-4&keywords=dc+motors|
+|4|Rechargable Batteries|Redox Reactions|-|
 |5|Metal/Plastic Base|-|-|
 |6|Insulated Wires|-|-|
 |7|Plastics for outer body|-|-|

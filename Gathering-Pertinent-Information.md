@@ -27,6 +27,12 @@ However the main application  that we thought  was observing the insect life thr
 * The second solution would be showing a 3D model of the insect. This enables the in-hand feeling of the texture of insect.
 * There are some Robots available. But they are of high cost and high maintenance.
 
+## **DIY PROJECTS**
+
+|S.NO.|DIY Projects|observation|Links|
+|-----|------------|-----------|-----|
+|1|Bluetooth Dancing Robot|Use of Bluetooth module|https://www.instructables.com/id/Social-Bug-bluetooth-dancing-robot/|
+|2|Solar Bug Bot|Use of various Electrical Components and processes involved|https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/|
 ## **COMPONENTS THAT MIGHT BE USED**
 
 |S.NO|COMPONENTS|WORKING PRINCIPLE|LINKS|

@@ -1,5 +1,6 @@
 ###  Designers:
-    1.Susheel(427)    2.Subhramanya.M.D(422)
+    1.Susheel(427)    
+    2.Subhramanya M D(422)
     3.Shravan T(409)
     4.Jigar H(454)
 

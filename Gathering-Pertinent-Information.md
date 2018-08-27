@@ -31,8 +31,13 @@ However the main application  that we thought  was observing the insect life thr
 
 |S.NO.|DIY Projects|observation|Links|
 |-----|------------|-----------|-----|
-|1|Bluetooth Dancing Robot|Use of Bluetooth module|https://www.instructables.com/id/Social-Bug-bluetooth-dancing-robot/|
-|2|Solar Bug Bot|Use of various Electrical Components and processes involved|https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/|
+|1|Robo-Scorpion|Outer Body|http://fallout.wikia.com/wiki/Robo-scorpion|
+|2|Bluetooth Dancing Robot|Use of Bluetooth module|https://www.instructables.com/id/Social-Bug-bluetooth-dancing-robot/|
+|3|Solar Bug Bot|Use of various Electrical Components and processes involved|https://www.instructables.com/id/Make-a-Solar-Powered-Bug-Robot/|
+|4|Simple Scorpion Robot|Use of DC motors; Alignment of legs;Tail|https://youtu.be/AwXZGaMe4m0|
+|5|Karigami robot|Outer body Design|https://youtu.be/hmELQQALcyw|
+|6|The Scorpion Hexa Bot|The claw Mechanism|https://youtu.be/KbliIAJVB9M|
+|7|Scorpion Robotics|Simplest assembly of the bot|https://youtu.be/o0lxxtvFwlg|
 ## **COMPONENTS THAT MIGHT BE USED**
 
 |S.NO|COMPONENTS|WORKING PRINCIPLE|LINKS|
@@ -44,6 +49,8 @@ However the main application  that we thought  was observing the insect life thr
 |5|Metal/Plastic Base|-|-|
 |6|Insulated Wires|-|-|
 |7|Plastics for outer body|-|-|
+
+The use of Arduino UNO came from the fact that it can be easily bundled through the bluetooth module and the official mobile app can be used to control the bot wirelessely.Also the Raspberry pi can be used instead of arduino. But since Arduino is widely used and it has the ease of programming with their official website; So we decided to go with Arduino.   
 
 
 

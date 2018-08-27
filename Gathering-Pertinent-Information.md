@@ -27,6 +27,17 @@ However the main application  that we thought  was observing the insect life thr
 * The second solution would be showing a 3D model of the insect. This enables the in-hand feeling of the texture of insect.
 * There are some Robots available. But they are of high cost and high maintenance.
 
+## **COMPONENTS THAT MIGHT BE USED**
+
+|S.NO|COMPONENTS|WORKING PRINCIPLE|LINKS|
+|----|----------|-----------------|-----|
+|1|ARDUINO UNO|Microcontroller based on Tmega328|
+|2|Bluetooth Module|sending & receiving data in the form of RADIOWAVES|
+|3|DC Motors|Whenever current carrying conductor is placed in a magnetic field it experiences mechanical force|-|
+|4|Rechargable Batteries|Redox Reactions|
+|5|Metal/Plastic Base|-|-|
+|6|Insulated Wires|-|-|
+|7|Plastics for outer body|-|-|
 
 
 

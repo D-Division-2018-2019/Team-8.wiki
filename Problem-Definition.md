@@ -51,6 +51,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 |Wireless|1|***|1|1|3|
 |Look|1|0|***|1|2|
 |Long life|0|0|0|***|0|
+
 Rank the objectives in order of decreasing value of importance and the list is
 1. Wireless
 2. Look

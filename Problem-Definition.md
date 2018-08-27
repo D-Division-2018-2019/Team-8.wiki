@@ -1,35 +1,39 @@
-###  Designers:
-    1. Shravan T(409) ,  
-    2. Subhramanya M D(422),
-    3. Susheel B(427) &
-    4. Jigar H(454).
+# **PROBLEM DEFINATION**
+***
+
+
+### Designers:
+1. Shravan T(409) ,  
+2. Subhramanya M D(422),
+3. Susheel B(427) &
+4. Jigar H(454).
 
 
 ### Clients: Mr.Sanjeev. 
 
-### Users: Insect Museum.
+### Users: Insect Museum.(also schools and other learning centres can use the product)
 
 
 |Sl.No.|Question such as|This question helps the designer to |
 |------|----------------|------------------------------------|
-|01|How should we control the robot|Establish client's objective|
-|02|Should it be stable or portable|Establish client's objective|
-|03|How should the robot look like|Establish client's objective|
-|04|How long should it work|Establish client's objective|
-|05|What should be the size of the robot|Identify constraints|
-|06|What should be the weight of robot|Identify constraints|
-|06|What should be the cost of the robot|Identify constraints|
-|07|What should be the motion parameters|Establish functions|
-|08|what are the other features that u expect from the robot|Establish functions|
+|01|How should we control the robot?|Establish client's objective|
+|02|Should it be stable or portable?|Establish client's objective|
+|03|How should the robot look like?|Establish client's objective|
+|04|How long should it work?|Establish client's objective|
+|05|What should be the size of the robot?|Identify constraints|
+|06|What should be the weight of robot?|Identify constraints|
+|06|What should be the cost of the robot?|Identify constraints|
+|07|What should be the motion parameters?|Establish functions|
+|08|what are the other features that u expect from the robot?|Establish functions|
 
 Obtain the information through basic survey and customer interaction and arrive at requirements
 
-|Sl. No.|Observation from Lit.Survey|Requirements|
+|Sl. No.|Parameters|decisions|
 |-------|---------------------------|------------|
-|01|Based on the weight of other robots|Total weight should not be more than 1kg|
+|01|Based on the weight(or Portability)|Total weight should not be more than 1kg|
 |02|Based on the cost of computing products in the market|Cost of robot should not exceed Rs 4000|
-|03|Based on the dimensions|Size of the robot should not exceed 15cm x 20cm x 15cm(l x b x h)|
-|04|Based on the portability|Robot should be wireless|
+|03|Based on the dimensions|Size of the robot should not exceed 15-20-15(l x b x h)|
+|04|Based on the Controls|Robot should be wireless|
 
 
 # 1.1 Identify client's objectives
@@ -66,7 +70,7 @@ Design a scorpion Bug Bot for a newly launched museum which should be wireless o
 
 # 1.3 Identify constraints
 
-1. Dimensions-should not exceed than the preferred dimensions 15*20*15(l x b x h in cm).
+1. Dimensions-should not exceed than the preferred dimensions 15-20-15(l x b x h in cm).
 2. Weight-should be less than a 1 kg.
 3. Budget-should not exceed more than Rs.4000.
 

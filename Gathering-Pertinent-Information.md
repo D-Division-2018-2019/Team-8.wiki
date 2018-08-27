@@ -52,6 +52,14 @@ However the main application  that we thought  was observing the insect life thr
 
 The use of Arduino UNO came from the fact that it can be easily bundled through the bluetooth module and the official mobile app can be used to control the bot wirelessely.Also the Raspberry pi can be used instead of arduino. But since Arduino is widely used and it has the ease of programming with their official website; So we decided to go with Arduino.   
 
+## **OBSERVATIONS FOR THE PROJECTS**
+
+|S.NO.|OBSERVATIONS|SOURCE|
+|-----|------------|------|
+|1|The part of the scorpion that stings, could be made out of waste syringe-end.|https://www.bing.com/images/search?view=detailV2&ccid=PrNJiZ8L&id=F3642A35086C2A446961737EB76B28D04A91AE0F&thid=OIP.PrNJiZ8LlOtPBKfXjPWgSwHaE7&mediaurl=https%3A%2F%2Fs-media-cache-ak0.pinimg.com%2F736x%2Fec%2F58%2F11%2Fec5811378c51e4cc32e782cedacafb17.jpg&exph=490&expw=736&q=diy%20scorpion%20robot&simid=608017932543919718&selectedindex=136&mode=overlay&adlt=demote&shtp=GetUrl&shid=f46395e2-6d73-4088-82c7-7e6367d42dca&form=EX0023&shth=OSH.fwsLCehvcJOetEzWY9s7rw|
+|2|All the legs need not to be given a separate DC motor. But instead a single DC motor can be used with a ligament that connects all the legs on one side of scorpion|Team Discussion|
+|3|
+
 
 
 

@@ -23,3 +23,13 @@
 Obtain the information through basic survey and customer interactionand arrive at requirments
 
 
+1.1 Identify client's objectives
+## step 1: Prepare a list of design objectives
+|Sl.No.|Objectives|
+|------|----------|
+|01|Should be wireless(Bluetooth/WiFi)|
+|02|Should be portable|
+|03|Should typically look like scorpion|
+|04|LOng life|
+
+

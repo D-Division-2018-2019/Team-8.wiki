@@ -1,13 +1,13 @@
 ###  Designers:
-    1.Shravan T(409)   
-    2.Subhramanya M D(422)
-    3.Susheel B(427)
-    4.Jigar H(454)
+    1. Shravan T(409) ,  
+    2. Subhramanya M D(422),
+    3. Susheel B(427) &
+    4. Jigar H(454).
 
 
-### Clients: Mr.Sanjeev 
+### Clients: Mr.Sanjeev. 
 
-### Users: Insect Museum
+### Users: Insect Museum.
 
 
 |Sl.No.|Question such as|This question helps the designer to |
@@ -40,7 +40,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 |01|Should be wireless(Bluetooth/Wi-Fi)|
 |02|Should be portable|
 |03|Should typically look like scorpion|
-|04|Long life|
+|04|Last for a long time|
 
 # 1.2 Prioritze the identified design objectives
  Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
@@ -56,32 +56,33 @@ Rank the objectives in order of decreasing value of importance and the list is
 1. Wireless
 2. Look
 3. Portable
-4. Long life 
+4. Last for a long time
 
-Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:
 
 ## Problem Definition version 1.1
 
-Design a scorpion Bug Bot for a newly launched museum which can be controlled by wirelessly (Bluetooth /Wi-Fi) and looks typically like a scorpion. It should be portable and should last for a long time.
+Design a scorpion Bug Bot for a newly launched museum which should be wireless operable (Bluetooth /Wi-Fi) and looks typically like a scorpion. It should be portable and should last for a long time.
 
 # 1.3 Identify constraints
 
-1. Dimensions-15cm x 20cm x 15cm (preferred - as less as possible)
-2. Weight-1kg(max.)
-3. Budget-rs.4000(max.)
+1. Dimensions-should not exceed than the preferred dimensions 15*20*15(l x b x h in cm).
+2. Weight-should be less than a 1 kg.
+3. Budget-should not exceed more than Rs.4000.
 
 ## Problem Definition version 1.2
 
-Design a scorpion Bug Bot for a newly launched museum which can controlled by wireless means (Bluetooth / Wi-Fi) and looks typically like a scorpion. It should be portable and should have long term life. Dimensions of the robot should not exceed 15cm x 20cm x 15cm(l x b x h) and the weight should not exceed 1kg. cost of the robot should not exceed Rs.4000/-.
+Design a scorpion Bug Bot for a newly launched museum which should be wireless operable (Bluetooth / Wi-Fi) and looks typically like a scorpion. It should be portable and should last for a long time. Dimensions of the robot should not exceed 15 x 20 x 15(l x b x h in cm) and the weight should not exceed 1 Kg. Budget should not exceed Rs.4000/-.
 
 # 1.4 Establish functions
 
-1. It should move forward and backward
-2. It should sting automatically
+1. It should move forward and backward.
+2. It should rotate 360 degrees.
+3. It should sting automatically.
 
 ## Problem Definition version 1.3
 
-Design a scorpion Bug Bot for a newly launched museum which can controlled by wireless means (Bluetooth / Wi-Fi) and looks typically like a scorpion. It should be portable and should have long term life. Dimensions of the robot should not exceed 15cm x 20cm x 15cm(l x b x h) and the weight should not exceed 1kg. cost of the robot should not exceed Rs.4000/-. The robot should be able to move forward and backward and should sting automatically if it senses anything close to it. 
+Design a scorpion Bug Bot for a newly launched museum which should be wireless operable (Bluetooth / Wi-Fi) and looks typically like a scorpion. It should be portable and should last for long time with less maintenance. Dimensions of the robot should not exceed 15 x 20 x 15(l x b x h in cm) and the weight should not exceed kg. Budget should not exceed Rs.4000/-. The robot should be able to move forward and backward and also it should be able to rotate 360 degrees . It even should sting automatically anything it senses in-front of it. 
 
 
 

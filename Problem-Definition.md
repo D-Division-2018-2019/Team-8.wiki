@@ -1,9 +1,22 @@
 ###  Designers:
-    1.Susheel
-    2.Subhramanyam
-    3.Shravan T
-    4.Jigar H
+    1.Susheel(427)
+    2.Subhramanya.M.D(422)
+    3.Shravan T(409)
+    4.Jigar H(454)
 
 ### Clients: Mr.Sanjeev 
 
-### Users:
+### Users: Insect Museum(other than that)
+
+|Sl.No.|Question such as|This question helps the designer to |
+|------|----------------|------------------------------------|
+|01|How should we control the robot|Establish client's objective|
+|02|Should it be stable or portable|Establish client's objective|
+|03|How should the robot look like|Establish client's objective|
+|04|How long should it work|Establish client's objective|
+|05|What should be the size of the robot|Identify constraints|
+|06|What should be the weight of robot|Identify constraints|
+|06|What should be the cost of the robot|Identify constraints|
+|07|What should be the motion parameters|Establish functions|
+|08|what are the other features that u expect from the robot|Establish functions|
+

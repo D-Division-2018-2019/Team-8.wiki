@@ -75,7 +75,7 @@ The use of Arduino UNO came from the fact that it can be easily bundled through 
 On an estimated basis the cost the model would be nearly Rs.3100 to Rs.3600, which is affordable not only for the museums but also for the schools or colleges.
 
 
-## **REFERANCES:**
+## **REFERENCES:**
 
 ### _Webpages:_
 For anatomical info about scorpion: https://pixshark.com/scorpion-internal-anatomy.htm

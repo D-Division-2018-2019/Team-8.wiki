@@ -19,6 +19,10 @@ Right from being a toy to act as robot in mars or from being a hobby robot to ac
  Do you think sending a 1 or 2 robots to  Mars or sending thousands  of  these tiny Bug Bots to mars; which one is  better  ?? Consider 2 or 3  Bots fail to work but there  are still many of these which are sent through just one  takeoff. But this is not true in case of normal robots. Also these Bots can be used  as an SPY  in the enemy territory. 
 
 However the main application  that we thought  was observing the insect life through these  Bots. These Bots in the future could observe the forest as well as help us in understanding behaviors of various animals in that habitat and give us the various required information.
+
+Now coming to our topic i.e,
+### **SCORPION BUG BOT**
+The need statement says that the museum requires some kind of an instrument(Bug Bot) that showcases the basic features of the scorpion.Making a Scorpion Bug Bot seems to be a pretty good idea for the museum. In this way they can explain the various  features of the scorpion without hurting the scorpion. But the real problem is developing a good Bot that has least cost and could showcase the features of scorpion.
  
 
 ## **EXISTING SOLUTIONS / OTHER SOLUTIONS**

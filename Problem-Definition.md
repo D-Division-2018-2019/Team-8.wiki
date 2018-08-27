@@ -33,6 +33,10 @@ Obtain the information through basic survey and customer interactionand arrive a
 |04|Long life|
 
 1.2 Prioritze the identified design objectives
+ Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
+|Objectives|Portable|Wireless|Look|Long life|Score|
+|----------|--------|--------|----|---------|-----|
+
 
 
 

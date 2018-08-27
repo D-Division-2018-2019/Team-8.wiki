@@ -7,5 +7,5 @@
 ## Clients:
 ### Users:
 
-Questions such as|This question helps the designer to
-1.|Establish Client's objectives
+|Questions such as|This question helps the designer to|
+|1.|Establish Client's objectives|

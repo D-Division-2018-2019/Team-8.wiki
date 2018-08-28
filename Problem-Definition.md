@@ -28,14 +28,9 @@
 
 Obtain the information through basic survey and customer interaction and arrive at requirements
 
-|Sl. No.|Parameters|decisions|
-|-------|----------|---------|
-|01|In how many parts the body is segmented|Body should be segmented into thee parts         (Cephalothorax/head, Mesosoma/abdomen, Metasoma/tail)|
-|02|How many pairs of legs or limbs should it have?|Should have 4 pairs legs/limbs|
-|03|How many segments each leg should have?|Each leg should have 4 segments|
-|04|How many segments should its tail have?|Tail should have 6 segments|
-|05|How many chelas(claws) it should have?|Should have a pair of chelas(claws) at the front|
-|06|How many segments each chela should have?|Each chela should have 3 segments|
+|Sl. No.| Observation From Lit.survey|requirements|
+|-------|----------------------------|------------|
+|1|
 
 
 # 1.1 Identify client's objectives
@@ -43,10 +38,10 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 |Sl.No.|Objectives|
 |------|----------|
-|01|Should be wireless(Bluetooth/Wi-Fi)|
+|01|Should be self-controlled/Automatic|
 |02|Should be portable|
 |03|Should look like scorpion|
-|04|should work automatically|
+|04|should sting automatically when enemy is nearby|
 
 # 1.2 Prioritze the identified design objectives
  Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)

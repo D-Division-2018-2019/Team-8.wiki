@@ -30,9 +30,14 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 |Sl. No.| Observation From Lit.survey|requirements|
 |-------|----------------------------|------------|
-|1|front jaws of a scorpion is of three segments|--|
-|2|tail of the scorpion is of six segments|--|
-|3|legs of the scorpion is of four segments|--|
+|1|the scorpion is segmented into three segments|--|
+|2|the size of scorpion varies from 9 mm to 23 cm|--|
+|3|front jaws of a scorpion is of three segments|--|
+|4|there are four pairs of clawed legs which helps in walking|--|
+|5|each leg pair varies in size|--|
+|6|legs of the scorpion varies in size|--|
+|7|tail of the scorpion is of three segments|--|
+
 
 
 # 1.1 Identify client's objectives

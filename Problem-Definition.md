@@ -35,8 +35,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 |3|front jaws of a scorpion is of three segments|--|
 |4|there are four pairs of clawed legs which helps in walking|--|
 |5|each leg pair varies in size|--|
-|6|legs of the scorpion varies in size|--|
-|7|tail of the scorpion is of three segments|--|
+|6|tail of the scorpion is of three segments|--|
 
 
 

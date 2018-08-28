@@ -43,8 +43,8 @@ Obtain the information through basic survey and customer interaction and arrive 
 |------|----------|
 |01|Should be wireless(Bluetooth/Wi-Fi)|
 |02|Should be portable|
-|03|Should typically look like scorpion|
-|04|Last for a long time|
+|03|Should look like scorpion|
+|04|should work automatically|
 
 # 1.2 Prioritze the identified design objectives
  Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)

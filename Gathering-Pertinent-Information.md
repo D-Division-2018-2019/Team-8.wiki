@@ -87,7 +87,14 @@ Distance L = 1/2 × T × C
 where L is the distance, T is the time between the emission and reception, and C is the sonic speed. (The value is multiplied by 1/2 because T is the time for go-and-return distance.)
 
 ### **4.Springs**
- For the pincers(front alligator mouth like tentacle) springs could be used so that the mechanism of the pincers is completed.The springs can provide the suspension to the whole scorpion model. The spring could be used at the joint of legs so that it would give a realistic feeling. 
+ For the pincers(front alligator mouth like tentacle) springs could be used so that the mechanism of the pincers is completed.The springs can provide the suspension to the whole scorpion model. The spring could be used at the joint of legs so that it would give a realistic feeling.
+
+### **5.Arduino** 
+
+![arduino UNO](https://upload.wikimedia.org/wikipedia/commons/5/57/Arduino-uno-perspective.jpg)
+Arduino UNO[6]
+
+Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world.Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or Breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++.
 
 
 

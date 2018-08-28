@@ -56,7 +56,7 @@ The need statement says that the museum requires some kind of an instrument(Bug 
 |6|Insulated Wires|-|-|
 |7|Plastics for outer body|-|-|
 
-The use of Arduino UNO came from the fact that it can be easily bundled through the bluetooth module and the official mobile app can be used to control the bot wirelessely.Also the Raspberry pi can be used instead of arduino. But since Arduino is widely used and it has the ease of programming with their official website; So we decided to go with Arduino.   
+  
 ## **Brief Description of the Components**
 ### **1.Servo Motors**
 
@@ -87,7 +87,7 @@ Distance L = 1/2 × T × C
 where L is the distance, T is the time between the emission and reception, and C is the sonic speed. (The value is multiplied by 1/2 because T is the time for go-and-return distance.)
 
 ### **4.Springs**
- For the pincers(front alligator mouth like tentacle) springs could be used The springs can provide the suspension to the whole scorpion model. The spring could be used at the joint of legs so that it would give a realistic feeling. 
+ For the pincers(front alligator mouth like tentacle) springs could be used so that the mechanism of the pincers is completed.The springs can provide the suspension to the whole scorpion model. The spring could be used at the joint of legs so that it would give a realistic feeling. 
 
 
 

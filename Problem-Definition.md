@@ -45,6 +45,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 |03|Should look like scorpion|
 |04|should sting automatically when enemy is nearby|
 
+
 # 1.2 Prioritze the identified design objectives
  Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
@@ -82,10 +83,11 @@ Design a scorpion Bug Bot for a newly launched museum which should be wireless o
 1. It should move forward and backward.
 2. It should rotate 360 degrees.
 3. It should sting automatically.
+4.the front jaws of the scorpion should be function.
 
 ## Problem Definition version 1.3
 
-Design a scorpion Bug Bot for a newly launched museum which should be wireless operable and aesthetically looks like a scorpion. It should be portable and should last for long time with less maintenance. Dimensions of the robot should not exceed 15 x 20 x 15(l x b x h in cm) and the weight should not exceed kg. Budget should not exceed Rs.4000/-. The robot should be able to move forward and backward and also it should be able to rotate 360 degrees . It even should sting automatically anything it senses in-front of it. 
+Design a scorpion Bug Bot for a newly launched museum which should be wireless operable and aesthetically looks like a scorpion. It should be portable and should last for long time with less maintenance. Dimensions of the robot should not exceed 15 x 20 x 15(l x b x h in cm) and the weight should not exceed kg. Budget should not exceed Rs.4000/-. The robot should be able to move forward and backward and also it should be able to rotate 360 degrees .The front jaws of the scorpion should be functioning and  It even should sting automatically when it senses anything in-front of it. 
 
 
 

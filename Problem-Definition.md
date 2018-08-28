@@ -30,8 +30,12 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 |Sl. No.|Parameters|decisions|
 |-------|----------|---------|
-|01|Based on the structures|Should have 8 limbs|
-|02|
+|01|Based on the structure|Body should be segmented into thee parts         (Cephalothorax/head, Mesosome/abdomen, Metasome/tail|
+|02|Based on the structure|Should have 4 pairs legs/limbs|
+|03|Based on the structure|Tail should have 6 segments|
+|04|Based on the structure|Each leg should have 4 segments|
+|05|Based on the structure|Should have a pair of jaws at the front|
+|06|Based on the structure|Each law should have 3 segments|
 
 
 # 1.1 Identify client's objectives

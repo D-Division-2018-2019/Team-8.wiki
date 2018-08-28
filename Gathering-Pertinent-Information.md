@@ -133,7 +133,7 @@ Bug Bot as helpers;https://phys.org/news/2017-10-robotic-bugs-insects-helpers.ht
 
 Servo Motors:https://www.electrical4u.com/what-is-servo-motor/
 
-### _IMAGE CITATION_ [1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  [2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.png[3]:https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg[4]:https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg[5]:http://i.stack.imgur.com/FG9QI.jpg
+### _IMAGE CITATION_        [1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  [2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.pn[3]:https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg  [4]:https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg[5]:http://i.stack.imgur.com/FG9QI.jpg
 
 
 

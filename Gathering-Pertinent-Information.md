@@ -57,6 +57,15 @@ The need statement says that the museum requires some kind of an instrument(Bug 
 |7|Plastics for outer body|-|-|
 
 The use of Arduino UNO came from the fact that it can be easily bundled through the bluetooth module and the official mobile app can be used to control the bot wirelessely.Also the Raspberry pi can be used instead of arduino. But since Arduino is widely used and it has the ease of programming with their official website; So we decided to go with Arduino.   
+## **Brief Description of the Components**
+### **Servo Motors**
+
+![ Basic Servo Motor [3]](https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg)
+
+The servo motor is usually a simple DC motor controlled for specific angular rotation with the help of additional servomechanism (a typical closed-loop feedback control system).The main reason behind using a servo is that it provides angular precision, i.e. it will only rotate as much we want and then stop and wait for next signal to take further action. The servo motor is unlike a standard electric motor which starts turning as when we apply power to it, and the rotation continues until we switch off the power. 
+
+These Motors can certainly be used in the Tail part of the scorpion where it decides the amount of rotation of the tail. Also it can be used in front Pincers.
+
 
 ## **OBSERVATIONS FOR THE PROJECTS**
 
@@ -94,7 +103,9 @@ Outer body and other ideas:https://kamigamirobots.com/
 
 Bug Bot as helpers;https://phys.org/news/2017-10-robotic-bugs-insects-helpers.html
 
-### _IMAGE CITATION_ [1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  [2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.png
+Servo Motors:https://www.electrical4u.com/what-is-servo-motor/
+
+### _IMAGE CITATION_ [1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  [2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.png[3]:https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg
 
 
 

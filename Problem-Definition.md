@@ -29,11 +29,9 @@
 Obtain the information through basic survey and customer interaction and arrive at requirements
 
 |Sl. No.|Parameters|decisions|
-|-------|---------------------------|------------|
-|01|Based on the weight(or Portability)|Total weight should not be more than 1kg|
-|02|Based on the cost of computing products in the market|Cost of robot should not exceed Rs 4000|
-|03|Based on the dimensions|Size of the robot should not exceed 15-20-15(l x b x h)|
-|04|Based on the Controls|Robot should be wireless|
+|-------|----------|---------|
+|01|Based on the structures|Should have 8 limbs|
+|02|
 
 
 # 1.1 Identify client's objectives
@@ -49,24 +47,24 @@ Obtain the information through basic survey and customer interaction and arrive 
 # 1.2 Prioritze the identified design objectives
  Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
-|Objectives|Portable|Wireless|Look|Long life|Score|
+|Objectives|Portable|Wireless|Aesthetic|Aoutomatic|Score|
 |----------|--------|--------|----|---------|-----|
-|Portable|***|0|0|1|1|
+|Portable|***|0|0|0|0|
 |Wireless|1|***|1|1|3|
-|Look|1|0|***|1|2|
-|Long life|0|0|0|***|0|
+|Aesthetic|1|0|***|1|2|
+|Automatic|1|0|0|***|1|
 
 Rank the objectives in order of decreasing value of importance and the list is
 1. Wireless
-2. Look
-3. Portable
-4. Last for a long time
+2. Aesthetic
+3. Automatic
+4. Portable
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:
 
 ## Problem Definition version 1.1
 
-Design a scorpion Bug Bot for a newly launched museum which should be wireless operable (Bluetooth /Wi-Fi) and looks typically like a scorpion. It should be portable and should last for a long time.
+Design a scorpion Bug Bot for a newly launched museum which should be wireless operable and aesthetically look like a scorpion. It should be portable and should automatic
 
 # 1.3 Identify constraints
 
@@ -76,7 +74,7 @@ Design a scorpion Bug Bot for a newly launched museum which should be wireless o
 
 ## Problem Definition version 1.2
 
-Design a scorpion Bug Bot for a newly launched museum which should be wireless operable (Bluetooth / Wi-Fi) and looks typically like a scorpion. It should be portable and should last for a long time. Dimensions of the robot should not exceed 15 x 20 x 15(l x b x h in cm) and the weight should not exceed 1 Kg. Budget should not exceed Rs.4000/-.
+Design a scorpion Bug Bot for a newly launched museum which should be wireless operable and aesthetically looks like a scorpion. It should be portable and should be automatic. Dimensions of the robot should not exceed 15 x 20 x 15(l x b x h in cm) and the weight should not exceed 1 Kg. Budget should not exceed Rs.4000/-.
 
 # 1.4 Establish functions
 
@@ -86,7 +84,7 @@ Design a scorpion Bug Bot for a newly launched museum which should be wireless o
 
 ## Problem Definition version 1.3
 
-Design a scorpion Bug Bot for a newly launched museum which should be wireless operable (Bluetooth / Wi-Fi) and looks typically like a scorpion. It should be portable and should last for long time with less maintenance. Dimensions of the robot should not exceed 15 x 20 x 15(l x b x h in cm) and the weight should not exceed kg. Budget should not exceed Rs.4000/-. The robot should be able to move forward and backward and also it should be able to rotate 360 degrees . It even should sting automatically anything it senses in-front of it. 
+Design a scorpion Bug Bot for a newly launched museum which should be wireless operable and aesthetically looks like a scorpion. It should be portable and should last for long time with less maintenance. Dimensions of the robot should not exceed 15 x 20 x 15(l x b x h in cm) and the weight should not exceed kg. Budget should not exceed Rs.4000/-. The robot should be able to move forward and backward and also it should be able to rotate 360 degrees . It even should sting automatically anything it senses in-front of it. 
 
 
 

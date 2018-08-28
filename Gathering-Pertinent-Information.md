@@ -58,13 +58,41 @@ The need statement says that the museum requires some kind of an instrument(Bug 
 
 The use of Arduino UNO came from the fact that it can be easily bundled through the bluetooth module and the official mobile app can be used to control the bot wirelessely.Also the Raspberry pi can be used instead of arduino. But since Arduino is widely used and it has the ease of programming with their official website; So we decided to go with Arduino.   
 ## **Brief Description of the Components**
-### **Servo Motors**
+### **1.Servo Motors**
 
 ![ Basic Servo Motor [3]](https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg)
 
+Basic Servo Motor[3]
+
 The servo motor is usually a simple DC motor controlled for specific angular rotation with the help of additional servomechanism (a typical closed-loop feedback control system).The main reason behind using a servo is that it provides angular precision, i.e. it will only rotate as much we want and then stop and wait for next signal to take further action. The servo motor is unlike a standard electric motor which starts turning as when we apply power to it, and the rotation continues until we switch off the power. 
 
-These Motors can certainly be used in the Tail part of the scorpion where it decides the amount of rotation of the tail. Also it can be used in front Pincers.
+These Motors can certainly be used in the Tail part of the scorpion where it decides the amount of rotation of the tail. Also it can be used in front Pincers(front legs).
+
+### **2.IR Sensors**
+
+![IR Sensor as object detector[4]](https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg)IR Sensor as object detector[4]
+
+The IR Sensors can be used as an object detector so that our scorpion bot could sense the obstacles around it.
+The basic concept of an Infrared Sensor which is used as Obstacle detector is to transmit an infrared signal,
+ this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver.There are five basic elements used in a typical infrared detection system: an infrared source, a transmission medium, optical component, infrared detectors or receivers and signal processing. Infrared lasers and Infrared LED’s of specific wavelength can be used as infrared sources. The three main types of media used for infrared transmission are vacuum, atmosphere and optical fibers.
+
+### **3.Ultrasonic Sensors**
+
+![Ultrasonic Sensors](http://i.stack.imgur.com/FG9QI.jpg) Ultrasonic Sensors[5]
+
+
+As the name indicates, ultrasonic sensors measure distance by using ultrasonic waves.
+The sensor head emits an ultrasonic wave and receives the wave reflected back from the target. Ultrasonic Sensors measure the distance to the target by measuring the time between the emission and reception.The distance can be calculated with the following formula:
+Distance L = 1/2 × T × C
+where L is the distance, T is the time between the emission and reception, and C is the sonic speed. (The value is multiplied by 1/2 because T is the time for go-and-return distance.)
+
+### **4.Springs**
+ For the pincers(front alligator mouth like tentacle) springs could be used The springs can provide the suspension to the whole scorpion model. The spring could be used at the joint of legs so that it would give a realistic feeling. 
+
+
+
+
+
 
 
 ## **OBSERVATIONS FOR THE PROJECTS**
@@ -105,7 +133,7 @@ Bug Bot as helpers;https://phys.org/news/2017-10-robotic-bugs-insects-helpers.ht
 
 Servo Motors:https://www.electrical4u.com/what-is-servo-motor/
 
-### _IMAGE CITATION_ [1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  [2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.png[3]:https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg
+### _IMAGE CITATION_ [1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  [2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.png[3]:https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg[4]:https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg[5]:http://i.stack.imgur.com/FG9QI.jpg
 
 
 

@@ -141,13 +141,16 @@ The relay module is an electrically operated switch that allows you to turn on o
 |S.No.|COMPONENT|COST(Rs)|
 |-----|---------|--------|
 |1|Arduino UNO|600|
-|2|Bluetooth Module|300|
-|3|Outer Body & Misclleaneous|1800|
-|4|DC Motors|400|
-| |Total|3100|
+|2|IR Sensors|100|
+|3|Outer Body & Misclleaneous|1500|
+|4|DC Motors/DC Geared/Servo Motors|700|
+|5|Lead Acid Battery|530|
+|6|Two Channel Relay|220|
+|7|Ultrasonic Sensor|200|
+| |Total|3850|
 
 
-On an estimated basis the cost the model would be nearly Rs.3100 to Rs.3600, which is affordable not only for the museums but also for the schools or colleges.
+On an estimated basis the cost the model would be nearly Rs.3850 to Rs.4500, which is affordable not only for the museums but also for the schools or colleges.
 
 
 ## **REFERENCES:**

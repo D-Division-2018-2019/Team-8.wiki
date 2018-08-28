@@ -30,13 +30,9 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 |Sl. No.| Observation From Lit.survey|requirements|
 |-------|----------------------------|------------|
-|1|the scorpion is segmented into three segments|--|
-|2|the size of scorpion varies from 9 mm to 23 cm|--|
-|3|front jaws of a scorpion is of three segments|--|
-|4|there are four pairs of clawed legs which helps in walking|--|
-|5|each leg pair varies in size|--|
-|6| each leg is of three segments
-|7|tail of the scorpion is of six segments|--|
+|1|Detection of the nearby obstacles/enemy| Use of IR, Ultrasonic, Proximity Sensors|
+|2| 
+
 
 
 
@@ -58,12 +54,12 @@ Obtain the information through basic survey and customer interaction and arrive 
 |----------|--------|--------|----|---------|-----|
 |Portable|***|0|0|0|0|
 |Wireless|1|***|1|1|3|
-|Aesthetic|1|0|***|1|2|
+|Aesthetics|1|0|***|1|2|
 |Automatic|1|0|0|***|1|
 
 Rank the objectives in order of decreasing value of importance and the list is
 1. Wireless
-2. Aesthetic
+2. Aesthetics
 3. Automatic
 4. Portable
 
@@ -71,7 +67,7 @@ Based on the information gathered through interaction with client, initial surve
 
 ## Problem Definition version 1.1
 
-Design a scorpion Bug Bot for a newly launched museum which should be wireless operable and aesthetically look like a scorpion. It should be portable and should automatic
+Design a scorpion Bug Bot for a newly launched museum which should be self-controlled and aesthetically look like a scorpion. It should be portable and should automatic
 
 # 1.3 Identify constraints
 

@@ -30,11 +30,11 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 |Sl. No.|Parameters|decisions|
 |-------|----------|---------|
-|01|Based on the structure|Body should be segmented into thee parts         (Cephalothorax/head, Mesosoma/abdomen, Metasoma/tail|
+|01|Based on the structure|Body should be segmented into thee parts         (Cephalothorax/head, Mesosoma/abdomen, Metasoma/tail)|
 |02|Based on the structure|Should have 4 pairs legs/limbs|
-|03|Based on the structure|Tail should have 6 segments|
-|04|Based on the structure|Each leg should have 4 segments|
-|05|Based on the structure|Should have a pair of chelas at the front|
+|03|Based on the structure|Each leg should have 4 segments|
+|04|Based on the structure|Tail should have 6 segments|
+|05|Based on the structure|Should have a pair of chelas(claws) at the front|
 |06|Based on the structure|Each chela should have 3 segments|
 
 

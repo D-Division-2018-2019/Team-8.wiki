@@ -49,13 +49,16 @@ The need statement says that the museum requires some kind of an instrument(Bug 
 |S.NO|COMPONENTS|WORKING PRINCIPLE|LINKS|
 |----|----------|-----------------|-----|
 |1|ARDUINO UNO|Microcontroller based on Tmega328|https://www.amazon.in/Uno-ATmega328P-Compatible-ATMEGA16U2-Arduino/dp/B015C7SC5U/ref=sr_1_4?s=industrial&ie=UTF8&qid=1535393454&sr=1-4&keywords=Arduino|
-|2|Bluetooth Module|sending & receiving data in the form of RADIOWAVES|https://www.amazon.in/REES52-Bluetooth-Transceiver-Module-Outputs/dp/B00R95Y0AK|
-|3|DC Motors|Whenever current carrying conductor is placed in a magnetic field it experiences mechanical force|https://www.amazon.in/NTL-National-Multipurpose-Brushed-Applications/dp/B01FW9IHN0/ref=sr_1_4?s=industrial&ie=UTF8&qid=1535393549&sr=1-4&keywords=dc+motors|
-|4|Rechargable Batteries|Redox Reactions|-|
-|5|Metal/Plastic Base|-|-|
-|6|Insulated Wires|-|-|
-|7|Plastics for outer body|-|-|
-
+|2|DC Motors|Whenever current carrying conductor is placed in a magnetic field it experiences mechanical force|https://www.amazon.in/NTL-National-Multipurpose-Brushed-Applications/dp/B01FW9IHN0/ref=sr_1_4?s=industrial&ie=UTF8&qid=1535393549&sr=1-4&keywords=dc+motors|
+|3|Lead-Acid Batteries|Redox Reactions|-|
+|4|Metal/Plastic Base|-|-|
+|5|Insulated Wires|-|-|
+|6|Plastics for outer body|-|-|
+|7|IR Sensor| works on the wavelength of Infrared rays|-|
+|8|Two Channel Relay| Electromagnetic Induction and attractin|-|
+|9|Servo Motor| Servo-Mechanism|-|
+|10|Ultrasonic Sensors| works on wavelength of ultrasonic waves|-|
+|11|Linear Actuators|Inclined Plane|-|
   
 ## **Brief Description of the Components**
 ### **1.Servo Motors**

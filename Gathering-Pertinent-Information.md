@@ -96,6 +96,28 @@ Arduino UNO[6]
 
 Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world.Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or Breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++.
 
+### **6.Linear Actuators**
+
+![](https://i.stack.imgur.com/i8SQq.jpg)
+Linear Actuators[7]
+Robots make use of actuators of all types to create motion. You'll find robotic systems that use actuators for arm control, head control, leg control and any other appendage that needs to interact with its environment. As robots become more advanced, we are seeing actuators in use for lip and eye control. While larger, standard actuators are used for larger parts, smaller mini-linear actuators or micro-actuators can be used for head, neck, eye and lip movements.Electric mini-linear actuators are the most economical choice for robotics engineers and hobbyists building their own robots. Long-term costs are significantly reduced. Over a two year period, electric mini-linear actuators can function up to 80% more efficiently than pneumatic or hydraulic alternatives.
+
+### **7.Lead-Acid Battery/SLA battery**
+
+![](http://image.made-in-china.com/2f0j00FjWQPvLZrpcs/Lead-Acid-Battery-12v-1-2ah.jpg)
+
+Lead-Acid Battery[8]
+The SLA batteries are still the cheapest option for high capacity. They require almost no maintenance for several years and can undergo a thousand of charge and discharge cycles until the discharge is no more than 30% of their capacity. In addition, the SLA batteries can output tons of current and are easy to charge. These batteries are widely available in low-cost.
+
+### **8.Two Channel Relay**
+
+![](https://micromechtronic.com/wp-content/uploads/2016/10/2-channel-relay-5v-600x600.jpg)
+
+Two Channel Relay[9]
+
+The relay module is an electrically operated switch that allows you to turn on or off a circuit using voltage and/or current much higher than a microcontroller could handle. There is no connection between the low voltage circuit operated by the microcontroller and the high power circuit. The relay protects each circuit from each other. 
+ 
+
 
 
 
@@ -140,7 +162,9 @@ Bug Bot as helpers;https://phys.org/news/2017-10-robotic-bugs-insects-helpers.ht
 
 Servo Motors:https://www.electrical4u.com/what-is-servo-motor/
 
-### _IMAGE CITATION_        [1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  [2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.pn[3]:https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg  [4]:https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg[5]:http://i.stack.imgur.com/FG9QI.jpg
+linear Actuators:https://www.actuatorzone.com/blog/about-actuators/types-robotic-linear-actuators/
+
+### _IMAGE CITATION_        [1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  [2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.pn[3]:https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg  [4]:https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg[5]:http://i.stack.imgur.com/FG9QI.jpg[6]:https://upload.wikimedia.org/wikipedia/commons/5/57/Arduino-uno-perspective.jpg[7]:https://i.stack.imgur.com/i8SQq.jpg[8]:http://image.made-in-china.com/2f0j00FjWQPvLZrpcs/Lead-Acid-Battery-12v-1-2ah.jpg[9]:https://micromechtronic.com/wp-content/uploads/2016/10/2-channel-relay-5v-600x600.jpg
 
 
 

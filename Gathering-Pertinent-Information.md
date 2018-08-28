@@ -110,7 +110,7 @@ Robots make use of actuators of all types to create motion. You'll find robotic 
 ![](http://image.made-in-china.com/2f0j00FjWQPvLZrpcs/Lead-Acid-Battery-12v-1-2ah.jpg)
 
 Lead-Acid Battery[8]
-The SLA batteries are still the cheapest option for high capacity. They require almost no maintenance for several years and can undergo a thousand of charge and discharge cycles until the discharge is no more than 30% of their capacity. In addition, the SLA batteries can output tons of current and are easy to charge. These batteries are widely available in low-cost.
+The SLA batteries are the cheapest option for high capacity. They require almost no maintenance for several years and can undergo a thousand of charge and discharge cycles until the discharge is no more than 30% of their capacity. In addition, the SLA batteries can output tons of current and are easy to charge. These batteries are widely available in low-cost.
 
 ### **8.Two Channel Relay**
 
@@ -132,7 +132,7 @@ The relay module is an electrically operated switch that allows you to turn on o
 |S.NO.|OBSERVATIONS|SOURCE|
 |-----|------------|------|
 |1|The part of the scorpion that stings, could be made out of waste syringe-end.|https://www.bing.com/images/search?view=detailV2&ccid=PrNJiZ8L&id=F3642A35086C2A446961737EB76B28D04A91AE0F&thid=OIP.PrNJiZ8LlOtPBKfXjPWgSwHaE7&mediaurl=https%3A%2F%2Fs-media-cache-ak0.pinimg.com%2F736x%2Fec%2F58%2F11%2Fec5811378c51e4cc32e782cedacafb17.jpg&exph=490&expw=736&q=diy%20scorpion%20robot&simid=608017932543919718&selectedindex=136&mode=overlay&adlt=demote&shtp=GetUrl&shid=f46395e2-6d73-4088-82c7-7e6367d42dca&form=EX0023&shth=OSH.fwsLCehvcJOetEzWY9s7rw|
-|2|All the legs need not to be given a separate DC motor. But instead a single DC motor can be used with a ligament that connects all the legs on one side of scorpion|Team Discussion|
+|2|All the legs need not to be given a separate DC motor. But instead a single DC motor can be used with a ligament that connects all the legs on one side of scorpion[COUPLING ROD MECHANISM]|Team Discussion|
 |3|The official Arduino mobile app can be used to program the scorpion which is a lot simpler and easier to work on.|https://create.arduino.cc/|
 |4|Since Arduino has 6 outputs, it can be alone used as a brain of the Scorpion.|https://store.arduino.cc/usa/arduino-pro-mini|
 |5|We can certainly use IR Sensors to detect enemy presence or to detect the obstacles.|https://www.electronicshub.org/ir-sensor/| 
@@ -170,7 +170,24 @@ Servo Motors:https://www.electrical4u.com/what-is-servo-motor/
 
 linear Actuators:https://www.actuatorzone.com/blog/about-actuators/types-robotic-linear-actuators/
 
-### _IMAGE CITATION_        [1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  [2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.pn[3]:https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg  [4]:https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg[5]:http://i.stack.imgur.com/FG9QI.jpg[6]:https://upload.wikimedia.org/wikipedia/commons/5/57/Arduino-uno-perspective.jpg[7]:https://i.stack.imgur.com/i8SQq.jpg[8]:http://image.made-in-china.com/2f0j00FjWQPvLZrpcs/Lead-Acid-Battery-12v-1-2ah.jpg[9]:https://micromechtronic.com/wp-content/uploads/2016/10/2-channel-relay-5v-600x600.jpg
+https://en.wikipedia.org/wiki/Coupling_rod
+
+IR Sensors:https://www.electronicshub.org/ir-sensor/
+
+Battery:https://www.engineersgarage.com/article/choosing-battery-robots
+
+Ultrasonic Sensor:https://www.keyence.com/ss/products/sensor/sensorbasics/ultrasonic/info/
+
+Two channel Relay:http://www.fecegypt.com/uploads/dataSheet/1480848003_2_channel_5v_10a_relay_module.pdf
+
+https://www.asme.org/engineering-topics/articles/robotics/bots-and-bugs-in-harmony
+
+
+
+### _IMAGE CITATION_        [1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  [2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.pn 
+[3]:https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg [4]:https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg
+[5]:http://i.stack.imgur.com/FG9QI.jpg[6]:https://upload.wikimedia.org/wikipedia/commons/5/57/Arduino-uno-perspective.jpg
+[7]:https://i.stack.imgur.com/i8SQq.jpg[8]:http://image.made-in-china.com/2f0j00FjWQPvLZrpcs/Lead-Acid-Battery-12v-1-2ah.jpg[9]:https://micromechtronic.com/wp-content/uploads/2016/10/2-channel-relay-5v-600x600.jpg
 
 
 

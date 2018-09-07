@@ -7,40 +7,41 @@ Design a scorpion Bug Bot for a newly launched museum which should be self-contr
 |Sl.no.|Inputs|Outputs|
 |------|------|-------| 
 |01|Power supply|Mechanical energy|
-|02|Charge battery|Discharge battery|
-|03|Switch on|Works accordingly|
+|02|Charged battery|Discharged battery|
+|03|Switch ON|Works accordingly|
 
 ## List the function of the systems:
 
 |Sl.no.|Fnction|
 |------|-------|
 |01|Free movement/Motion|
-|02|Hunt|
+|02|Hunt/ Sting|
 |03|Changing the battery|
 
 list the tasks(actions performed by user)associated with each of the functions:
-Free movement:
 
-|user action|machine action|
+## 1.Free Movement:
+
+|User Action|Machine Action|
 |-----------|--------------|
-|1)switch on|starts moving after 10seconds|
-|  |1)moves forward for x seconds|
-|  |2)takes a right turn and moves straight for x seconds|
-|  |3)takes a left turn and moves straight for x seconds|
-|  |4)again takes a left turn and moves straight for x seconds|
-|  |5)takes a right turn and moves straight for x seconds|
-|  |6)takes a right turn and moves straight for x seconds|
-|  |7)takes a right turn and moves straight for x seconds|
-|  |8)wait for y seconds|
-|  |repeat the above cycle|
+|1)Switch ON|Starts moving after 10seconds|
+|  |1)Moves forward for 'x' seconds|
+|  |2)Takes a right turn and moves straight for 'x' seconds|
+|  |3)Takes a left turn and moves straight for 'x' seconds|
+|  |4)Again takes a left turn and moves straight for 'x' seconds|
+|  |5)Takes a left turn and moves straight for 'x' seconds|
+|  |6)Takes a right turn and moves straight for 'x' seconds|
+|  |7)Takes a right turn and moves straight for 'x' seconds|
+|  |8.Takes a right turn and returns to the initial position|
+|  |9.Wait for 'y' seconds|
+|  |10.Repeat the above cycle from step 1|
 
 
-Hunt:
-
-|user action|machine action|
+## **2.Hunt/ Sting:**
+|User Action|Machine Action|
 |----|--------------|
-|  |1)detects the enemy or prey through sensor|
-|  |2)goes near it|
-|  |3)stings the enemy or prey for 2 times|
-|  |4)leaves and continues the loop|
+|  |1)Detects the enemy or prey through sensor|
+|  |2)Goes near it|
+|  |3)Stings the enemy or prey for 2 times|
+|  |4)Leaves and continues the loop|
 

@@ -61,7 +61,8 @@ list the tasks(actions performed by user)associated with each of the functions:
 
 ## **Glass Box**
 
-![final glass box](https://user-images.githubusercontent.com/42506931/45227930-577c1180-b2df-11e8-8e4b-1a81d2575b63.png)
+![screenshot 20](https://user-images.githubusercontent.com/42506931/45235577-ecd6d000-b2f6-11e8-915b-21290a22a996.png)
+
 
 ## Morphological Chart:
 

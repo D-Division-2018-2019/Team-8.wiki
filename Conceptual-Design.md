@@ -19,6 +19,7 @@ Design a scorpion Bug Bot for a newly launched museum which should be self-contr
 |03|Changing the battery|
 
 list the tasks(actions performed by user)associated with each of the functions:
+Free movement:
 
 |user action|machine action|
 |-----------|--------------|
@@ -32,4 +33,14 @@ list the tasks(actions performed by user)associated with each of the functions:
 |  |7)takes a right turn and moves straight for x seconds|
 |  |8)wait for y seconds|
 |  |repeat the above cycle|
+
+
+Hunt:
+
+|Hunt|machine action|
+|----|--------------|
+|  |1)detects the enemy or prey through sensor|
+|  |2)goes near it|
+|  |3)stings the enemy or prey for 2 times|
+|  |4)leaves and continues the loop|
 

@@ -30,14 +30,14 @@ list the tasks(actions performed by user)associated with each of the functions:
 
 |User Action|Machine Action|
 |-----------|--------------|
-|1)Switch ON|Starts moving after 10seconds|
-|  |1)Moves forward for 'x' seconds|
-|  |2)Takes a right turn and moves straight for 'x' seconds|
-|  |3)Takes a left turn and moves straight for 'x' seconds|
-|  |4)Again takes a left turn and moves straight for 'x' seconds|
-|  |5)Takes a left turn and moves straight for 'x' seconds|
-|  |6)Takes a right turn and moves straight for 'x' seconds|
-|  |7)Takes a right turn and moves straight for 'x' seconds|
+|1.Switch ON|Starts moving after 10seconds|
+|  |1.Moves forward for 'x' seconds|
+|  |2.Takes a right turn and moves straight for 'x' seconds|
+|  |3.Takes a left turn and moves straight for 'x' seconds|
+|  |4.Again takes a left turn and moves straight for 'x' seconds|
+|  |5.Takes a left turn and moves straight for 'x' seconds|
+|  |6.Takes a right turn and moves straight for 'x' seconds|
+|  |7.Takes a right turn and moves straight for 'x' seconds|
 |  |8.Takes a right turn and returns to the initial position|
 |  |9.Wait for 'y' seconds|
 |  |10.Repeat the above cycle from step 1|
@@ -46,15 +46,18 @@ list the tasks(actions performed by user)associated with each of the functions:
 ## **2.Hunt/ Sting:**
 |User Action|Machine Action|
 |----|--------------|
-|  |1)Detects the enemy or prey(if any) through sensor|
-|  |2)Goes near it|
-|  |3)Stings the enemy or prey for 2 times|
-|  |4)Leaves and continues the loop|
+|  |1.Detects the enemy or prey(if any) through sensor|
+|  |2.Goes near it|
+|  |3.Stings the enemy or prey for 2 times|
+|  |4.Leaves and continues the loop|
 
 ## 3.Changing The Battery:
 |User Action|Machine Action|
 |----|--------------|
-
+| |1.Indication of low battery with red LED on|
+| |2.Stop functioning|
+|2.Changing the battery| |
+| |3.Starts working|
 
 
 

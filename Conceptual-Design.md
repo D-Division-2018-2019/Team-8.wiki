@@ -37,7 +37,7 @@ Free movement:
 
 Hunt:
 
-|Hunt|machine action|
+|user action|machine action|
 |----|--------------|
 |  |1)detects the enemy or prey through sensor|
 |  |2)goes near it|

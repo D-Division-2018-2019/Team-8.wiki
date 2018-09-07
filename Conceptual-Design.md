@@ -71,7 +71,7 @@ list the tasks(actions performed by user)associated with each of the functions:
 |Stinging|Stepper motor(attached to the base) with a C shaped tail![tail](https://user-images.githubusercontent.com/42506931/45229240-efc7c580-b2e2-11e8-8bd0-c206c7dafd06.png)|Stepper Motors at each point of rotation of C-shaped arm![](https://www.3ders.org/images2016/3d-printed-scorpion-robot-autonomous-stinging-tail7.jpg) |Five Bar Link Parallel Robot Mechanism![screenshot 15](https://user-images.githubusercontent.com/42506931/45234196-9f586400-b2f2-11e8-9dcc-8f91052d5223.png)|Criss-Cross arrangement:https://youtu.be/fqEUVfYwgjU|
 |Switch ON/OFF|Mobile|Button|Switch|Audio|
 |Detection of Enemy/Prey/Obstacle|IR Sensors![](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)|Proximity Sensors![](https://upload.wikimedia.org/wikipedia/commons/3/35/Capacitiv_Proximity_Switch.jpg)|Ultrasonic Sensor![](https://www.littlebirdelectronics.com.au/assets/full/PL-1605.jpg)|Laser Sensor or All Radiation Sensors![](https://upload.wikimedia.org/wikipedia/commons/a/a4/All_radiation_sensors.jpg)|
-
+|Gripper(Claws)|Two Finger Gripper
 
 
 

@@ -10,6 +10,8 @@ Design a scorpion Bug Bot for a newly launched museum which should be self-contr
 |02|Charged battery|Discharged battery|
 |03|Switch ON|Works accordingly|
 
+
+
 ## List the function of the systems:
 
 |Sl.no.|Fnction|
@@ -40,8 +42,15 @@ list the tasks(actions performed by user)associated with each of the functions:
 ## **2.Hunt/ Sting:**
 |User Action|Machine Action|
 |----|--------------|
-|  |1)Detects the enemy or prey through sensor|
+|  |1)Detects the enemy or prey(if any) through sensor|
 |  |2)Goes near it|
 |  |3)Stings the enemy or prey for 2 times|
 |  |4)Leaves and continues the loop|
+
+## 3.Changing The Battery:
+|User Action|Machine Action|
+|----|--------------|
+
+
+
 

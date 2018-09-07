@@ -63,6 +63,12 @@ list the tasks(actions performed by user)associated with each of the functions:
 
 ![final glass box](https://user-images.githubusercontent.com/42506931/45227930-577c1180-b2df-11e8-8e4b-1a81d2575b63.png)
 
+## Morphological Chart:
+
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|------|------|------|------|
+|Walking/ Motion|Clans Mechanism|Six Legged Mechanism|Wheels | |
+|Stinging|Stepper motor(attached to the base) with a C shaped tail|
 
 
 

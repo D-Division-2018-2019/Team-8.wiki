@@ -86,7 +86,7 @@ Design a scorpion Bug Bot for a newly launched museum which should be self-contr
 1. It should move forward and backward.
 2. It should rotate 360 degrees.
 3. It should sting automatically.
-4.the front jaws of the scorpion should be function.
+4. The front jaws of the scorpion should function.
 
 ## Problem Definition version 1.3
 

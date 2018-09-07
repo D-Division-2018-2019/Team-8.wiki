@@ -68,7 +68,8 @@ list the tasks(actions performed by user)associated with each of the functions:
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
 |Walking/ Motion|Clans Mechanism|Six Legged Mechanism|Wheels | |
-|Stinging|Stepper motor(attached to the base) with a C shaped tail|
+|Stinging|Stepper motor(attached to the base) with a C shaped tail![tail](https://user-images.githubusercontent.com/42506931/45229240-efc7c580-b2e2-11e8-8bd0-c206c7dafd06.png)
+|
 
 
 

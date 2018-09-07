@@ -18,4 +18,18 @@ Design a scorpion Bug Bot for a newly launched museum which should be self-contr
 |02|Hunt|
 |03|Changing the battery|
 
+list the tasks(actions performed by user)associated with each of the functions:
+
+|user action|machine action|
+|-----------|--------------|
+|1)switch on|starts moving after 10seconds|
+|  |1)moves forward for x seconds|
+|  |2)takes a right turn and moves straight for x seconds|
+|  |3)takes a left turn and moves straight for x seconds|
+|  |4)again takes a left turn and moves straight for x seconds|
+|  |5)takes a right turn and moves straight for x seconds|
+|  |6)takes a right turn and moves straight for x seconds|
+|  |7)takes a right turn and moves straight for x seconds|
+|  |8)wait for y seconds|
+|  |repeat the above cycle|
 

@@ -21,6 +21,9 @@ Design a scorpion Bug Bot for a newly launched museum which should be self-contr
 |02|Hunt/ Sting|
 |03|Changing the battery|
 
+![fdbhdbs](https://user-images.githubusercontent.com/42506931/45210650-c80a3a80-b2ad-11e8-93b2-02a479be3d61.png)
+
+
 list the tasks(actions performed by user)associated with each of the functions:
 
 ## 1.Free Movement:

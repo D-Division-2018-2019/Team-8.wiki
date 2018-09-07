@@ -10,6 +10,7 @@ Design a scorpion Bug Bot for a newly launched museum which should be self-contr
 |02|Charged battery|Discharged battery|
 |03|Switch ON|Works accordingly|
 
+![college project3](https://user-images.githubusercontent.com/42506931/45210366-ffc4b280-b2ac-11e8-8fe5-a2281d33b3e7.png)
 
 
 ## List the function of the systems:

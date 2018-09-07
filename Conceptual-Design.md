@@ -69,7 +69,8 @@ list the tasks(actions performed by user)associated with each of the functions:
 |--------|------|------|------|------|
 |Walking/ Motion|klan's Mechanism![](https://upload.wikimedia.org/wikipedia/commons/6/69/F4-motion.gif)|Six Legged Mechanism![whatsapp image 2018-09-07 at 10 02 56 pm](https://user-images.githubusercontent.com/42506931/45231627-34a32a80-b2ea-11e8-815e-d660dce1ecdc.jpeg)|Jansen's Method![](https://upload.wikimedia.org/wikipedia/commons/4/41/Cardboard_Theo_Jansen_Linkage.JPG) |Wheels at the base with dummy legs can be also used for locomotion |
 |Stinging|Stepper motor(attached to the base) with a C shaped tail![tail](https://user-images.githubusercontent.com/42506931/45229240-efc7c580-b2e2-11e8-8bd0-c206c7dafd06.png)
-|
+|Switch ON/OFF|Mobile|Button|Switch|Audio|
+|Detection of Enemy/Prey/Obstacle|IR Sensors![](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)|Proximity Sensors![](https://upload.wikimedia.org/wikipedia/commons/3/35/Capacitiv_Proximity_Switch.jpg)|Ultrasonic Sensor![](https://upload.wikimedia.org/wikipedia/commons/1/17/HC_SR04_Ultrasonic_sensor_1480319_20_21_HDR_Enhancer.jpg)|Laser Sensor|
 
 
 

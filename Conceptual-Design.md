@@ -79,29 +79,31 @@ list the tasks(actions performed by user)associated with each of the functions:
 ## Design 1:
 
 * Criss-Cross arrangement for Stinging.
-* Audio sensors for Switch ON/OFF.
+* RF sensor for Switch ON/OFF.
 * Klan's Mechanism for Locomotion.
 * Two Finger Mechanism for Claws.
-* Ultrasonic Sensors for Detection of Enemy/Prey/Obstacle.
+* Laser Sensor for Detection of Enemy/Prey/Obstacle.
+
+![](https://user-images.githubusercontent.com/42506931/45252295-a3779680-b371-11e8-9e0d-dc6f6d270cbf.jpg)
 
 
 
-Here we have used criss-cross mechanism for stinging which we had seen in YouTube.It consists of criss-cross arrangement that expands and contracts linearly. Also we considered Audio sensors for switching ON/OFF so that we don't have to touch the bot or else it will sting.
+The figure shows the side view of the bot.Here we have used criss-cross mechanism for stinging which we had seen in YouTube.It consists of criss-cross arrangement that expands and contracts linearly. Also we considered RF sensors for switching ON/OFF so that we don't have to touch the bot or else it will sting. We have used klan's mechanism.
 
 ## Design 2:
 
 * Five bar link parallel mechanism for stinging.
-* Button for switching ON/OFF.
-* Eight/Six legged mechanism for locomotion.
-* Long Screw mechanism for claws.
+* IR based remote system for switching ON/OFF.
+* Jansen's  mechanism for locomotion.
+* Parallel finger mechanism for claws.
 * IR Sensor for detection of Enemy/Prey.
 
 ![img_20180908_083348 2](https://user-images.githubusercontent.com/42495415/45249981-42d36400-b347-11e8-9661-663f39e8549c.jpg)
 
 ## Design 3:
 
-* Servo motor(attached to the base) with a C shaped tail for Stinging.
-* Bluetooth Module for switch ON/OFF.
+* Five bar link parallel mechanism for motion.
+* Blueto for switch ON/OFF.
 * Laser Sensor for Detection of Enemy/Prey.
 * Jansen's method for locomotion.
 * Two finger gripper for claws.

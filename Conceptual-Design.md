@@ -80,7 +80,7 @@ list the tasks(actions performed by user)associated with each of the functions:
 
 * Criss-Cross arrangement for Stinging.
 * Audio sensors for Switch ON/OFF.
-* Klan's Mechanism for Locomotion.
+3* Klan's Mechanism for Locomotion.
 * Two Finger Mechanism for Claws.
 * Ultrasonic Sensors for Detection of Enemy/Prey/Obstacle.
 
@@ -97,6 +97,17 @@ Here we have used criss-cross mechanism for stinging which we had seen in YouTub
 * IR Sensor for detection of Enemy/Prey.
 
 ![img_20180908_083348 2](https://user-images.githubusercontent.com/42495415/45249981-42d36400-b347-11e8-9661-663f39e8549c.jpg)
+
+## Design 3:
+
+* Stepper motor(attached to the base) with a C shaped tail for Stinging.
+* Bluetooth Module for switch ON/OFF.
+* Laser Sensor for Detection of Enemy/Prey.
+* Jansen's method for locomotion.
+* Two finger gripper for claws
+
+
+
 
 
 

@@ -86,11 +86,11 @@ Design a scorpion Bug Bot for a newly launched museum which should be self-contr
 1. It should move forward and backward.
 2. It should rotate 360 degrees.
 3. It should sting automatically.
-4. The front jaws of the scorpion should function.
+4. The front claws of the scorpion should function.
 
 ## Problem Definition version 1.3
 
-Design a scorpion Bug Bot for a newly launched museum which should be self-controlled and aesthetically looks like a scorpion. It should be portable and should last for long time with less maintenance. Dimensions of the robot should not exceed 15 x 20 x 15(l x b x h in cm) and the weight should not exceed kg. Budget should not exceed Rs.4000/-. The robot should be able to move forward and backward and also it should be able to rotate 360 degrees .The front jaws of the scorpion should be functioning and  It even should sting automatically when it senses anything in-front of it. And thus show the basic features of the Scorpion.
+Design a scorpion Bug Bot for a newly launched museum which should be self-controlled and aesthetically looks like a scorpion. It should be portable and should last for long time with less maintenance. Dimensions of the robot should not exceed 15 x 20 x 15(l x b x h in cm) and the weight should not exceed 1 kg. Budget should not exceed Rs.4000/-. The robot should be able to move forward and backward and also it should be able to rotate 360 degrees .The front claws of the scorpion should be functioning and  It even should sting automatically when it senses anything in-front of it. And thus show the basic features of the Scorpion.
 
 
 

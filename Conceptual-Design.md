@@ -90,8 +90,13 @@ Here we have used criss-cross mechanism for stinging which we had seen in YouTub
 
 ## Design 2:
 
+* Five bar link parallel mechanism for stinging.
+* Button for switching ON/OFF.
+* Eight/Six legged mechanism for locomotion.
+* Long Screw mechanism for claws.
+* IR Sensor for detection of Enemy/Prey.
 
-
+![img_20180908_083348 2](https://user-images.githubusercontent.com/42495415/45249981-42d36400-b347-11e8-9661-663f39e8549c.jpg)
 
 
 

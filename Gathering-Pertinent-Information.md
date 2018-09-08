@@ -156,38 +156,53 @@ On an estimated basis the cost the model would be nearly Rs.3850 to Rs.4500, whi
 ## **REFERENCES:**
 
 ### _Webpages:_
-For anatomical info about scorpion: https://pixshark.com/scorpion-internal-anatomy.htm
+For anatomical info about scorpion:  Date of edit: https://pixshark.com/scorpion-internal-anatomy.htm
 
-Swarm Robotics:https://en.wikipedia.org/wiki/Swarm_robotics
+Swarm Robotics:Date of edit: may 2016 
+      site:https://en.wikipedia.org/wiki/Swarm_robotics
+      admin:wikipedia
 
 Application of Bots:http://www.learnaboutrobots.com/bugs.htm
 
 Outer body and other ideas:https://kamigamirobots.com/
 
-Bug Bot as helpers;https://phys.org/news/2017-10-robotic-bugs-insects-helpers.html
+Bug Bot as helpers: site: https://phys.org/news/2017-10-robotic-bugs-insects-helpers.html
+                    date of edit: oct 4,2017
+                    by: Aisling Irwin, horizon magazine.
 
-Servo Motors:https://www.electrical4u.com/what-is-servo-motor/
+Servo Motors: Site: https://www.electrical4u.com/what-is-servo-motor/
+              Date of edit: Monday 21st ,2018
+             
+linear Actuators: site: https://www.actuatorzone.com/blog/about-actuators/types-robotic-linear-actuators/
+                        https://en.wikipedia.org/wiki/Coupling_rod
+                  Date of edit: march 6,2014
+                  Admin: Progressive automation 
+                  
 
-linear Actuators:https://www.actuatorzone.com/blog/about-actuators/types-robotic-linear-actuators/
+IR Sensors: Site: https://www.electronicshub.org/ir-sensor/
+            admin:electronics hub
 
-https://en.wikipedia.org/wiki/Coupling_rod
-
-IR Sensors:https://www.electronicshub.org/ir-sensor/
-
-Battery:https://www.engineersgarage.com/article/choosing-battery-robots
-
-Ultrasonic Sensor:https://www.keyence.com/ss/products/sensor/sensorbasics/ultrasonic/info/
-
-Two channel Relay:http://www.fecegypt.com/uploads/dataSheet/1480848003_2_channel_5v_10a_relay_module.pdf
-
-https://www.asme.org/engineering-topics/articles/robotics/bots-and-bugs-in-harmony
-
+Battery: Site: https://www.engineersgarage.com/article/choosing-battery-robots
+         By: Hari prassath K
+         
+Ultrasonic Sensor: Site: https://www.keyence.com/ss/products/sensor/sensorbasics/ultrasonic/info/
+                   admin:sensor basics
+Two channel Relay: Site: http://www.fecegypt.com/uploads/dataSheet/1480848003_2_channel_5v_10a_relay_module.pdf
+                         https://www.asme.org/engineering-topics/articles/robotics/bots-and-bugs-in-harmony
+                   Date of edit: december 2017
+                   By: Micheal Abrams, ASME.org
 
 
-### _IMAGE CITATION_        [1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  [2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.pn 
-[3]:https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg [4]:https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg
-[5]:http://i.stack.imgur.com/FG9QI.jpg[6]:https://upload.wikimedia.org/wikipedia/commons/5/57/Arduino-uno-perspective.jpg
-[7]:https://i.stack.imgur.com/i8SQq.jpg[8]:http://image.made-in-china.com/2f0j00FjWQPvLZrpcs/Lead-Acid-Battery-12v-1-2ah.jpg[9]:https://micromechtronic.com/wp-content/uploads/2016/10/2-channel-relay-5v-600x600.jpg
+### _IMAGE CITATION_     
+[1]:https://img-new.cgtrader.com/items/80501/beetle_ladybug_robot_3d_model_3ds_fbx_c4d_obj_e530e24d-7081-4b4f-af98-c49cdbb5a200.jpg  
+[2]:https://d1u5p3l4wpay3k.cloudfront.net/fallout_gamepedia/e/e5/Robo-scorpion.pn 
+[3]:https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg 
+[4]:https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg
+[5]:http://i.stack.imgur.com/FG9QI.jpg
+[6]:https://upload.wikimedia.org/wikipedia/commons/5/57/Arduino-uno-perspective.jpg
+[7]:https://i.stack.imgur.com/i8SQq.jpg
+[8]:http://image.made-in-china.com/2f0j00FjWQPvLZrpcs/Lead-Acid-Battery-12v-1-2ah.jpg
+[9]:https://micromechtronic.com/wp-content/uploads/2016/10/2-channel-relay-5v-600x600.jpg
 
 
 

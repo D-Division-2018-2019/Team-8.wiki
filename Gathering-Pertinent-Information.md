@@ -65,7 +65,7 @@ The need statement says that the museum requires some kind of an instrument(Bug 
 
 ![ Basic Servo Motor [3]](https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg)
 
-Basic Servo Motor[3]<br>
+                     Basic Servo Motor[3]<br>
 
 The servo motor is usually a simple DC motor controlled for specific angular rotation with the help of additional servomechanism (a typical closed-loop feedback control system).The main reason behind using a servo is that it provides angular precision, i.e. it will only rotate as much we want and then stop and wait for next signal to take further action. The servo motor is unlike a standard electric motor which starts turning as when we apply power to it, and the rotation continues until we switch off the power. 
 
@@ -73,7 +73,8 @@ These Motors can certainly be used in the Tail part of the scorpion where it dec
 
 ### **2.IR Sensors**
 
-![IR Sensor as object detector[4]](https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg)IR Sensor as object detector[4]<br>
+![IR Sensor as object detector[4]](https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg)
+                        IR Sensor as object detector[4]<br>
 
 The IR Sensors can be used as an object detector so that our scorpion bot could sense the obstacles around it.
 The basic concept of an Infrared Sensor which is used as Obstacle detector is to transmit an infrared signal,
@@ -82,7 +83,7 @@ The basic concept of an Infrared Sensor which is used as Obstacle detector is to
 ### **3.Ultrasonic Sensors**
 
 ![Ultrasonic Sensors](http://i.stack.imgur.com/FG9QI.jpg) 
-Ultrasonic Sensors[5]<br>
+                             Ultrasonic Sensors[5]<br>
 
 
 As the name indicates, ultrasonic sensors measure distance by using ultrasonic waves.
@@ -96,28 +97,28 @@ where L is the distance, T is the time between the emission and reception, and C
 ### **5.Arduino** 
 
 ![arduino UNO](https://upload.wikimedia.org/wikipedia/commons/5/57/Arduino-uno-perspective.jpg)
-Arduino UNO[6]
+                             Arduino UNO[6]
 
 Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world.Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or Breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++.
 
 ### **6.Linear Actuators**
 
 ![](https://i.stack.imgur.com/i8SQq.jpg)
-                        Linear Actuators[7]<br>
+                         Linear Actuators[7]<br>
 Robots make use of actuators of all types to create motion. You'll find robotic systems that use actuators for arm control, head control, leg control and any other appendage that needs to interact with its environment. As robots become more advanced, we are seeing actuators in use for lip and eye control. While larger, standard actuators are used for larger parts, smaller mini-linear actuators or micro-actuators can be used for head, neck, eye and lip movements.Electric mini-linear actuators are the most economical choice for robotics engineers and hobbyists building their own robots. Long-term costs are significantly reduced. Over a two year period, electric mini-linear actuators can function up to 80% more efficiently than pneumatic or hydraulic alternatives.
 
 ### **7.Lead-Acid Battery/SLA battery**
 
 ![](http://image.made-in-china.com/2f0j00FjWQPvLZrpcs/Lead-Acid-Battery-12v-1-2ah.jpg)
 
-Lead-Acid Battery[8]
+                           Lead-Acid Battery[8]
 The SLA batteries are the cheapest option for high capacity. They require almost no maintenance for several years and can undergo a thousand of charge and discharge cycles until the discharge is no more than 30% of their capacity. In addition, the SLA batteries can output tons of current and are easy to charge. These batteries are widely available in low-cost.
 
 ### **8.Two Channel Relay**
 
 ![](https://micromechtronic.com/wp-content/uploads/2016/10/2-channel-relay-5v-600x600.jpg)
 
-Two Channel Relay[9]
+                          Two Channel Relay[9]<br>
 
 The relay module is an electrically operated switch that allows you to turn on or off a circuit using voltage and/or current much higher than a microcontroller could handle. There is no connection between the low voltage circuit operated by the microcontroller and the high power circuit. The relay protects each circuit from each other. 
  

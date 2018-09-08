@@ -65,7 +65,7 @@ The need statement says that the museum requires some kind of an instrument(Bug 
 
 ![ Basic Servo Motor [3]](https://www.robotshop.com/media/catalog/product/cache/1/image/900x900/9df78eab33525d08d6e5fb8d27136e95/h/i/hitec-hs645mg-servo-motor_2.jpg)
 
-Basic Servo Motor[3]
+Basic Servo Motor[3]<br>
 
 The servo motor is usually a simple DC motor controlled for specific angular rotation with the help of additional servomechanism (a typical closed-loop feedback control system).The main reason behind using a servo is that it provides angular precision, i.e. it will only rotate as much we want and then stop and wait for next signal to take further action. The servo motor is unlike a standard electric motor which starts turning as when we apply power to it, and the rotation continues until we switch off the power. 
 
@@ -73,7 +73,7 @@ These Motors can certainly be used in the Tail part of the scorpion where it dec
 
 ### **2.IR Sensors**
 
-![IR Sensor as object detector[4]](https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg)IR Sensor as object detector[4]
+![IR Sensor as object detector[4]](https://www.electronicshub.org/wp-content/uploads/2015/01/1.-IR-Sensors.jpg)IR Sensor as object detector[4]<br>
 
 The IR Sensors can be used as an object detector so that our scorpion bot could sense the obstacles around it.
 The basic concept of an Infrared Sensor which is used as Obstacle detector is to transmit an infrared signal,
@@ -81,7 +81,8 @@ The basic concept of an Infrared Sensor which is used as Obstacle detector is to
 
 ### **3.Ultrasonic Sensors**
 
-![Ultrasonic Sensors](http://i.stack.imgur.com/FG9QI.jpg) Ultrasonic Sensors[5]
+![Ultrasonic Sensors](http://i.stack.imgur.com/FG9QI.jpg) 
+Ultrasonic Sensors[5]<br>
 
 
 As the name indicates, ultrasonic sensors measure distance by using ultrasonic waves.
@@ -102,7 +103,7 @@ Arduino is an open source computer hardware and software company, project, and u
 ### **6.Linear Actuators**
 
 ![](https://i.stack.imgur.com/i8SQq.jpg)
-Linear Actuators[7]
+                        Linear Actuators[7]<br>
 Robots make use of actuators of all types to create motion. You'll find robotic systems that use actuators for arm control, head control, leg control and any other appendage that needs to interact with its environment. As robots become more advanced, we are seeing actuators in use for lip and eye control. While larger, standard actuators are used for larger parts, smaller mini-linear actuators or micro-actuators can be used for head, neck, eye and lip movements.Electric mini-linear actuators are the most economical choice for robotics engineers and hobbyists building their own robots. Long-term costs are significantly reduced. Over a two year period, electric mini-linear actuators can function up to 80% more efficiently than pneumatic or hydraulic alternatives.
 
 ### **7.Lead-Acid Battery/SLA battery**
@@ -158,39 +159,40 @@ On an estimated basis the cost the model would be nearly Rs.3850 to Rs.4500, whi
 ### _Webpages:_
 For anatomical info about scorpion: Site: https://pixshark.com/scorpion-internal-anatomy.htm
 
-Swarm Robotics: Date of edit: may 2016 
-                site:https://en.wikipedia.org/wiki/Swarm_robotics
-                admin:wikipedia
+Swarm Robotics: Date of edit: may 2016 <br>
+                site:https://en.wikipedia.org/wiki/Swarm_robotics<br>
+                admin:wikipedia<br>
 
 Application of Bots: Site: http://www.learnaboutrobots.com/bugs.htm
 
 Outer body and other ideas: Site: https://kamigamirobots.com/
 
-Bug Bot as helpers: site: https://phys.org/news/2017-10-robotic-bugs-insects-helpers.html
-                    date of edit: oct 4,2017
-                    by: Aisling Irwin, horizon magazine.
+Bug Bot as helpers: site: https://phys.org/news/2017-10-robotic-bugs-insects-helpers.html<br>
+                    date of edit: oct 4,2017<br>
+                    by: Aisling Irwin, horizon magazine.<br>
 
-Servo Motors: Site: https://www.electrical4u.com/what-is-servo-motor/
+Servo Motors: Site: https://www.electrical4u.com/what-is-servo-motor/<br>
               Date of edit: Monday 21st ,2018
              
-linear Actuators: site: https://www.actuatorzone.com/blog/about-actuators/types-robotic-linear-actuators/
-                        https://en.wikipedia.org/wiki/Coupling_rod
-                  Date of edit: march 6,2014
-                  Admin: Progressive automation 
+linear Actuators: site: https://www.actuatorzone.com/blog/about-actuators/types-robotic-linear-actuators/<br>
+                        https://en.wikipedia.org/wiki/Coupling_rod<br>
+                  Date of edit: march 6,2014<br>
+                  Admin: Progressive automation <br>
                   
 
-IR Sensors: Site: https://www.electronicshub.org/ir-sensor/
-            admin:electronics hub
+IR Sensors: Site: https://www.electronicshub.org/ir-sensor/<br>
+            admin:electronics hub<br>
 
-Battery: Site: https://www.engineersgarage.com/article/choosing-battery-robots
-         By: Hari prassath K
+Battery: Site: https://www.engineersgarage.com/article/choosing-battery-robots<br>
+         By: Hari prassath K<br>
          
-Ultrasonic Sensor: Site: https://www.keyence.com/ss/products/sensor/sensorbasics/ultrasonic/info/
-                   admin:sensor basics
-Two channel Relay: Site: http://www.fecegypt.com/uploads/dataSheet/1480848003_2_channel_5v_10a_relay_module.pdf
-                         https://www.asme.org/engineering-topics/articles/robotics/bots-and-bugs-in-harmony
-                   Date of edit: december 2017
-                   By: Micheal Abrams, ASME.org
+Ultrasonic Sensor: Site: https://www.keyence.com/ss/products/sensor/sensorbasics/ultrasonic/info/<br>
+                   admin:sensor basics<br>
+
+Two channel Relay: Site: http://www.fecegypt.com/uploads/dataSheet/1480848003_2_channel_5v_10a_relay_module.pdf<br>
+                         https://www.asme.org/engineering-topics/articles/robotics/bots-and-bugs-in-harmony,br>
+                   Date of edit: december 2017<br>
+                   By: Micheal Abrams, ASME.org<br>
 
 
 ### _IMAGE CITATION_     

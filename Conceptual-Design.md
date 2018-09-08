@@ -102,10 +102,10 @@ The figure shows the side view of the bot.Here we have used criss-cross mechanis
 
 ## Design 3:
 
-* Five bar link parallel mechanism for motion.
-* Blueto for switch ON/OFF.
-* Laser Sensor for Detection of Enemy/Prey.
-* Jansen's method for locomotion.
+* Six-legged mechanism for motion.
+* Bluetooth for switch ON/OFF.
+* Ultrasonic Sensor for Detection of Enemy/Prey.
+* C-shaped arm attached to the base with servo motor.
 * Two finger gripper for claws.
 
 
@@ -114,10 +114,12 @@ The figure shows the side view of the bot.Here we have used criss-cross mechanis
 ## Design 4:
 
 * Servo Motors at each point of rotation of C-shaped arm for stinging.
-* Switch for switching ON/OFF.
+* Button at tail-end for switching ON/OFF.
 * Proximity sensor for detection of Enemy/Prey.
 * Wheels at the base for locomotion.
 * Two finger gripper for claws.
+
+![](https://user-images.githubusercontent.com/42506931/45252355-67910100-b372-11e8-929b-0726de907ca7.jpg)
 
 
 

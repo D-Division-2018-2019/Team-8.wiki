@@ -108,6 +108,8 @@ The figure shows the side view of the bot.Here we have used criss-cross mechanis
 * C-shaped arm attached to the base with servo motor.
 * Two finger gripper for claws.
 
+![](https://user-images.githubusercontent.com/42506931/45252196-63fc7a80-b370-11e8-9620-c7ed982a5a7c.jpg)
+
 
 
 

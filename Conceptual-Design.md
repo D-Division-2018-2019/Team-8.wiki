@@ -98,7 +98,7 @@ The figure shows the side view of the bot.Here we have used criss-cross mechanis
 * Parallel finger mechanism for claws.
 * IR Sensor for detection of Enemy/Prey.
 
-![](![](![img_20180908_144626](https://user-images.githubusercontent.com/42506931/45252611-42eb5800-b377-11e8-819b-9f0ef5c01454.jpg)))
+![](https://user-images.githubusercontent.com/42506931/45252611-42eb5800-b377-11e8-819b-9f0ef5c01454.jpg)
 
 ## Design 3:
 

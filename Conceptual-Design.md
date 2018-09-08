@@ -1,6 +1,6 @@
 # Conceptual Design
 ##  Problem definition:
-Design a scorpion Bug Bot for a newly launched museum which should be self-controlled and aesthetically looks like a scorpion. It should be portable and should last for long time with less maintenance. Dimensions of the robot should not exceed 15 x 20 x 15(l x b x h in cm) and the weight should not exceed kg. Budget should not exceed Rs.4000/-. The robot should be able to move forward and backward and also it should be able to rotate 360 degrees .The front claws of the scorpion should be functioning and  it even should sting automatically when it senses anything in-front of it. And thus show the basic features of the Scorpion.
+Design a scorpion Bug Bot for a newly launched museum which should be self-controlled and aesthetically looks like a scorpion. It should be portable and should last for long time with less maintenance. Dimensions of the robot should not exceed 15 x 20 x 15(l x b x h in cm) and the weight should not exceed 1 kg. Budget should not exceed Rs.4000/-. The robot should be able to move forward and backward and also it should be able to rotate 360 degrees .The front claws of the scorpion should be functioning and  it even should sting automatically when it senses anything in-front of it. And thus show the basic features of the Scorpion.
 
 ## List of inputs,outputs of the system and represent black box model:
 
@@ -100,7 +100,7 @@ Here we have used criss-cross mechanism for stinging which we had seen in YouTub
 
 ## Design 3:
 
-* Stepper motor(attached to the base) with a C shaped tail for Stinging.
+* Servo motor(attached to the base) with a C shaped tail for Stinging.
 * Bluetooth Module for switch ON/OFF.
 * Laser Sensor for Detection of Enemy/Prey.
 * Jansen's method for locomotion.
@@ -111,7 +111,7 @@ Here we have used criss-cross mechanism for stinging which we had seen in YouTub
 
 ## Design 4:
 
-* Stepper Motors at each point of rotation of C-shaped arm for stinging.
+* Servo Motors at each point of rotation of C-shaped arm for stinging.
 * Switch for switching ON/OFF.
 * Proximity sensor for detection of Enemy/Prey.
 * Wheels at the base for locomotion.

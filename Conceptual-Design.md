@@ -104,7 +104,20 @@ Here we have used criss-cross mechanism for stinging which we had seen in YouTub
 * Bluetooth Module for switch ON/OFF.
 * Laser Sensor for Detection of Enemy/Prey.
 * Jansen's method for locomotion.
-* Two finger gripper for claws
+* Two finger gripper for claws.
+
+![dlifhiosdh](https://user-images.githubusercontent.com/42495415/45250127-a27f3e80-b34a-11e8-9c4a-d689b86ac963.png)
+
+
+## Design 4:
+
+* Stepper Motors at each point of rotation of C-shaped arm for stinging.
+* Switch for switching ON/OFF.
+* Proximity sensor for detection of Enemy/Prey.
+* Wheels at the base for locomotion.
+* Two finger gripper for claws.
+
+
 
 
 

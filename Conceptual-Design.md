@@ -85,10 +85,11 @@ list the tasks(actions performed by user)associated with each of the functions:
 * Laser Sensor for Detection of Enemy/Prey/Obstacle.
 
 ![](https://user-images.githubusercontent.com/42506931/45252295-a3779680-b371-11e8-9e0d-dc6f6d270cbf.jpg)
+[Design 1]
 
 
 
-The figure shows the side view of the bot.Here we have used criss-cross mechanism for stinging which we had seen in YouTube.It consists of criss-cross arrangement that expands and contracts linearly. Also we considered RF sensors for switching ON/OFF so that we don't have to touch the bot or else it will sting. We have used klan's mechanism.
+The figure shows the side view of the bot.Here we have used criss-cross mechanism for stinging which we had seen in YouTube.It consists of criss-cross arrangement that expands and contracts linearly. Also we have considered RF sensors for switching ON/OFF so that we don't have to touch the bot or else it will sting. We have used klan's mechanism for motion of the bot.
 
 ## Design 2:
 
@@ -99,6 +100,7 @@ The figure shows the side view of the bot.Here we have used criss-cross mechanis
 * IR Sensor for detection of Enemy/Prey.
 
 ![](https://user-images.githubusercontent.com/42506931/45252611-42eb5800-b377-11e8-819b-9f0ef5c01454.jpg)
+[Design 2]
 
 The figure shows a side view of the bot where four legs on one side are run by Jansen's method and the stinging is controlled by a five bar link parallel mechanism. To avoid stinging of the bot during Switching OFF IR based system is used for switching ON/OFF. Also parallel finger mechanism is used as claws.  
 
@@ -111,6 +113,7 @@ The figure shows a side view of the bot where four legs on one side are run by J
 * Two finger gripper for claws.
 
 ![](https://user-images.githubusercontent.com/42506931/45252196-63fc7a80-b370-11e8-9620-c7ed982a5a7c.jpg)
+[Design 3]
 
 The figure shows an aerial view of the bot. On the base plates there are three thin metal plates. The three metal plates are linked as shown in the figure. The central plate is linked with a stepper motor such that an alternate backward and forward motion is produced when the motor is switched ON.This alternate motion causes all the legs on both sides to move so that the bot has some motion. Two finger mechanism is used for claws. Also to avoid stinging during turning OFF the bot, we have used bluetooth module for turning ON/OFF.Ultrasonic sensors in the front is used for detection purposes.Also  C-shaped arm attached to the base with servo motor is used in stinging.
 
@@ -126,6 +129,9 @@ The figure shows an aerial view of the bot. On the base plates there are three t
 * Two finger gripper for claws.
 
 ![](https://user-images.githubusercontent.com/42506931/45252355-67910100-b372-11e8-929b-0726de907ca7.jpg)
+[Design 4]
+
+The figure shows the scorpion bot with 4 wheels at the base and the legs are dummy.The tail consists of servo motors at each point of rotation of the tail. Detection function is executed by proximity sensors and claws are represented by two finger mechanism. Also to avoid stinging during switching OFF, button is fixed at tail-end or the back of the bot.
 
 
 

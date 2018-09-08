@@ -74,6 +74,18 @@ list the tasks(actions performed by user)associated with each of the functions:
 |Detection of Enemy/Prey/Obstacle|IR Sensors![](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)|Proximity Sensors![](https://upload.wikimedia.org/wikipedia/commons/3/35/Capacitiv_Proximity_Switch.jpg)|Ultrasonic Sensor![](https://www.littlebirdelectronics.com.au/assets/full/PL-1605.jpg)|Laser Sensor or All Radiation Sensors![](https://upload.wikimedia.org/wikipedia/commons/a/a4/All_radiation_sensors.jpg)|
 |Gripper(Claws)|Two Finger Gripper![screenshot 19](https://user-images.githubusercontent.com/42506931/45235346-34a92780-b2f6-11e8-9c18-8c21300d4cb6.png)|Parallel Finger Gripper![screenshot 20](https://user-images.githubusercontent.com/42506931/45235577-ecd6d000-b2f6-11e8-915b-21290a22a996.png)|
 
+## **Designs Based on Morphological Chart Combination**
+
+## Design 1:
+
+* Criss-Cross arrangement for Stinging.
+* Audio sensors for Switch ON/OFF.
+* Klan's Mechanism for Locomotion.
+* Two Finger Mechanism for Claws.
+* Ultrasonic Sensors for Detection of Enemy/Prey/Obstacle.
+
+
+
 
 
 

@@ -100,6 +100,8 @@ The figure shows the side view of the bot.Here we have used criss-cross mechanis
 
 ![](https://user-images.githubusercontent.com/42506931/45252611-42eb5800-b377-11e8-819b-9f0ef5c01454.jpg)
 
+The figure shows a side view of the bot where four legs on one side are run by Jansen's method and the stinging is controlled by a five bar link parallel mechanism. To avoid stinging of the bot during Switching OFF IR based system is used for switching ON/OFF. Also parallel finger mechanism is used as claws.  
+
 ## Design 3:
 
 * Six-legged mechanism for motion.
@@ -109,6 +111,8 @@ The figure shows the side view of the bot.Here we have used criss-cross mechanis
 * Two finger gripper for claws.
 
 ![](https://user-images.githubusercontent.com/42506931/45252196-63fc7a80-b370-11e8-9620-c7ed982a5a7c.jpg)
+
+The figure shows an aerial view of the bot. On the base plates there are three thin metal plates. The three metal plates are linked as shown in the figure. The central plate is linked with a stepper motor such that an alternate backward and forward motion is produced when the motor is switched ON.This alternate motion causes all the legs on both sides to move so that the bot has some motion. Also to avoid stinging during 
 
 
 

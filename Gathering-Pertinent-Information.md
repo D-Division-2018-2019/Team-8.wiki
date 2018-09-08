@@ -156,15 +156,15 @@ On an estimated basis the cost the model would be nearly Rs.3850 to Rs.4500, whi
 ## **REFERENCES:**
 
 ### _Webpages:_
-For anatomical info about scorpion:  Date of edit: https://pixshark.com/scorpion-internal-anatomy.htm
+For anatomical info about scorpion: Site: https://pixshark.com/scorpion-internal-anatomy.htm
 
-Swarm Robotics:Date of edit: may 2016 
-      site:https://en.wikipedia.org/wiki/Swarm_robotics
-      admin:wikipedia
+Swarm Robotics: Date of edit: may 2016 
+                site:https://en.wikipedia.org/wiki/Swarm_robotics
+                admin:wikipedia
 
-Application of Bots:http://www.learnaboutrobots.com/bugs.htm
+Application of Bots: Site: http://www.learnaboutrobots.com/bugs.htm
 
-Outer body and other ideas:https://kamigamirobots.com/
+Outer body and other ideas: Site: https://kamigamirobots.com/
 
 Bug Bot as helpers: site: https://phys.org/news/2017-10-robotic-bugs-insects-helpers.html
                     date of edit: oct 4,2017

@@ -128,7 +128,7 @@ The figure shows an aerial view of the bot. On the base plates there are three t
 * Wheels at the base for locomotion.
 * Two finger gripper for claws.
 
-![](https://user-images.githubusercontent.com/42506931/45252355-67910100-b372-11e8-929b-0726de907ca7.jpg)
+![scorpion design4](https://user-images.githubusercontent.com/42495415/45260631-01f05380-b40a-11e8-98e0-8798a93fe1a6.jpg)
 [Design 4]
 
 The figure shows the scorpion bot with 4 wheels at the base and the legs are dummy.The tail consists of servo motors at each point of rotation of the tail. Detection function is executed by proximity sensors and claws are represented by two finger mechanism. Also to avoid stinging during switching OFF, button is fixed at tail-end or the back of the bot.

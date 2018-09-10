@@ -73,6 +73,9 @@ Considering Design Idea 3 as Datum:
 |Sensing & Stinging| - | - |DATUM | - | 
 |Cost| - | - |DATUM | 0 |
 |Portability| - | - |DATUM | + |
-|Score+| 0 | 0 | - | 2 |
-|Score-| 4 | 4 | - | 2 |
-|Total| -4 | -4 | - | 0 |
+|**Score+**| 0 | 0 | - | 9 |
+|**Score-**| -18 | -18 | - | -15  |
+|**Total**| -18| -18 | - | -6 |
+
+The Best Concept selected is **Design Idea 3**
+***

@@ -11,7 +11,7 @@
 * Laser Sensor for Detection of Enemy/Prey/Obstacle
 
 
-## **Design Idea 3:**
+## **Design Idea 2:**
 
 ![](https://user-images.githubusercontent.com/42506931/45252611-42eb5800-b377-11e8-819b-9f0ef5c01454.jpg)
 
@@ -20,3 +20,24 @@
 * Jansen's mechanism for locomotion.
 * Parallel finger mechanism for claws.
 * IR Sensor for detection of Enemy/Prey.
+
+## **Design Idea 3:**
+
+![](https://user-images.githubusercontent.com/42506931/45252196-63fc7a80-b370-11e8-9620-c7ed982a5a7c.jpg)
+
+* Six-legged mechanism for motion.
+* Bluetooth for switch ON/OFF.
+* Ultrasonic Sensor for Detection of Enemy/Prey.
+* C-shaped arm attached to the base with servo motor.
+* Two finger gripper for claws
+
+## **Design Idea 4:**
+
+![](https://user-images.githubusercontent.com/42495415/45260646-61e6fa00-b40a-11e8-9751-985f32dbd5de.jpg)
+
+* Servo Motors at each point of rotation of C-shaped arm for stinging.
+* Button at tail-end for switching ON/OFF.
+* Proximity sensor for detection of Enemy/Prey.
+* Wheels at the base for locomotion.
+* Two finger gripper for claws.
+

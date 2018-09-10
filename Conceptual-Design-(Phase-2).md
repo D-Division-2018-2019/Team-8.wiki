@@ -68,11 +68,11 @@ Considering Design Idea 3 as Datum:
 
 |Objectives|D.Idea 1|D.Idea 2|D.Idea 3|D.Idea 4|
 |----------|--------|--------|--------|--------|
-|Safety| | |DATUM | |
-|Motion| | |DATUM | |
-|Sensing & Stinging| | |DATUM | | 
-|Cost| | |DATUM | |
-|Portability| | |DATUM | |
-|Score+| | |DATUM| |
-|Score-| | |DATUM | |
-|Total| | |DATUM | |
+|Safety| 0 | 0 |DATUM | - |
+|Motion| - | - |DATUM | + |
+|Sensing & Stinging| - | - |DATUM | - | 
+|Cost| - | - |DATUM | 0 |
+|Portability| - | - |DATUM | + |
+|Score+| 0 | 0 | - | 2 |
+|Score-| 4 | 4 | - | 2 |
+|Total| -4 | -4 | - | 0 |

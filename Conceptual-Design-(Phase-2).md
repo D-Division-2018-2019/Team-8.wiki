@@ -72,10 +72,43 @@ Considering Design Idea 3 as Datum:
 |Motion| - | - |DATUM | + |
 |Sensing & Stinging| - | - |DATUM | - | 
 |Cost| - | - |DATUM | 0 |
-|Portability| - | - |DATUM | + |
+|Portability| 0 | 0 |DATUM | + |
 |**Score+**| 0 | 0 | - | 9 |
-|**Score-**| -18 | -18 | - | -15  |
+|**Score-**| -16 | -16 | - | -15  |
 |**Total**| -18| -18 | - | -6 |
 
 The Best Concept selected is **Design Idea 3**
 ***
+
+## **Justification**
+
+### Design Idea 1:
+
+|Objective|Score given|Justification|
+|---------|-----------|-------------|
+|Safety|0 |Since both are wireless both are safe| 
+|Motion|- |The D.Idea 1 has a motion which includes Klan's mechanism; Which is lot complicated to practically design when compared to Six-legged mechanism| 
+|Sensing & Stinging|- |The D.Idea 1 includes laser sensor which is does the same work as ultrasonic sensor does, but its a lot costlier; Also the Criss-Cross mechanism for stinging is not reliable since it may break at any point of time.| 
+|Cost|- |The Laser senor,Klan's mechanism and the criss-cross arrangement are a bit on the expensive side especially the laser sensor.|
+|Portability|0 |Since both have delicate walking mechanisms there is no difference in portability
+
+### Design Idea 2:
+
+|Objective|Score given|Justification|
+|---------|-----------|-------------|
+|Safety|0 | 
+|Motion|- | 
+|Sensing & Stinging|- | 
+|Cost|- | 
+|Portability|0 | 
+
+### Design Idea 4:
+
+|Objective|Score given|Justification|
+|---------|-----------|-------------|
+|Safety|- | 
+|Motion|+ | 
+|Sensing & Stinging|- | 
+|Cost|0 | 
+|Portability|+ | 
+

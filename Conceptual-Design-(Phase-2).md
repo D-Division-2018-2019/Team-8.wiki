@@ -55,8 +55,8 @@
 
 |OBJECTIVES|WEIGHTAGE|
 |----------|---------|
-|Safety| |
-|Motion| |
-|Sensing & Stinging| |
-|Cost| |
-|Portability| |
+|Safety|09 |
+|Motion|07 |
+|Sensing & Stinging|06 |
+|Cost|03 |
+|Portability|02 |

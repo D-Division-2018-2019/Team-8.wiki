@@ -100,7 +100,7 @@ The figure shows the side view of the bot.Here we have used criss-cross mechanis
 * Parallel finger mechanism for claws.
 * IR Sensor for detection of Enemy/Prey.
 
-![](https://user-images.githubusercontent.com/42506931/45252611-42eb5800-b377-11e8-819b-9f0ef5c01454.jpg)
+
 [Design 2]
 
 The figure shows a side view of the bot where four legs on one side are run by Jansen's method and the stinging is controlled by a five bar link parallel mechanism. To avoid stinging of the bot during Switching OFF IR based system is used for switching ON/OFF. Also parallel finger mechanism is used as claws.  

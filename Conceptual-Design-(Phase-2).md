@@ -13,7 +13,7 @@
 
 ## **Design Idea 2:**
 
-![](https://user-images.githubusercontent.com/42506931/45252611-42eb5800-b377-11e8-819b-9f0ef5c01454.jpg)
+![p_20180911_172104_1](https://user-images.githubusercontent.com/42495415/45359541-7bdf3300-b5ea-11e8-939b-314150c66723.jpg)
 
 * Five bar link parallel mechanism for stinging.
 * IR based remote system for switching ON/OFF.

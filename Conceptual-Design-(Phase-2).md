@@ -44,9 +44,13 @@
 ## **Below are the identified and prioritised Objectives:**
 
 1.Safety (while switching OFF).
+
 2.Motion of Bot (with minimal complication).
+
 3.Sensing and Stinging.
+
 4.Cost.
+
 5.Portability.
 
 ## **Assigning the weightage for the stated Objectives:**

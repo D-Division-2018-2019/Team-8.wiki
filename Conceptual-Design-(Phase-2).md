@@ -92,4 +92,47 @@ The best concept selected is Design 1
 # **Clustering of glass box**
 
 
+![glass box1](https://user-images.githubusercontent.com/42495415/45550173-bf82a880-b847-11e8-8f3f-5a6d42b9a5c9.png)
+
+## **Identifying the sub-systems**
+* Walking Unit
+* Stinging Unit
+* Power supply Unit
+
+## **Interactions between the sub-systems:** 
+|Unit|Interaction|Power supply Unit|Stinging Unit|
+|----|-----------|-----------------|-------------|
+|Walking Unit|Material|NO|NO|
+|Walking Unit|Data|NO|YES|
+|Walking Unit |Energy|YES|NO|
+|Walking Unit |Spaceious|NO|YES|
+Walking needs energy which is given by the power supply unit.
+The robot should not stinging simply while walking so it needs a program.
+The sting(tail) in placed on the body.
+
+
+|Unit|Interaction|Power supply Unit|Walking Unit|
+|----|-----------|-----------------|------------|
+|Stinging Unit|Material|NO|NO|
+|Stinging Unit|Data|NO|YES|
+|Stinging Unit |Energy|YES|NO|
+|Stinging Unit |Spaceious|NO|YES|
+The robot should not stinging simply while walking so it needs a program.
+The robot needs energy to sting which is given by the power supply unit.
+The sting(tail) in placed on the body.
+
+|Unit|Interaction|Walking Unit|Stinging Unit|
+|----|-----------|------------|-------------|
+|Power Supply Unit |Material|NO|NO|
+|Power Supply Unit |Data|NO|NO|
+|Power Supply Unit |Energy|YES |YES |
+|Power Supply Unit |Spaceious|NO |NO |
+energy should be given to the robot to walk.
+energy should be given to the robot to sting. 
+
+
+
+
+
+
 

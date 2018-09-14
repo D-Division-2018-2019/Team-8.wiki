@@ -5,7 +5,7 @@
 ![](https://user-images.githubusercontent.com/42506931/45252295-a3779680-b371-11e8-9e0d-dc6f6d270cbf.jpg)
 
 * Criss-Cross arrangement for Stinging.
-* Button at the tail end for Switching ON/OFF.
+* Button at the back of tail for Switching ON/OFF.
 * Klan's Mechanism for Locomotion.
 * Two Finger Mechanism for Claws.
 * Ultrasonic for Detection of Enemy/Prey/Obstacle
@@ -75,10 +75,12 @@
 ## **PUGH Chart**
 
 Considering D.Idea 3 as Datum,
+
+
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
 |Asthetics| | |DATUM| |
-|Safety| + | ++ |DATUM | ++ |
+|Safety| + | - |DATUM | 0 |
 |Fully Automatic & Wireless| | |DATUM | |
 |Free Motion| | |DATUM | |
 |Sensing & Stinging| | |DATUM | |
@@ -95,30 +97,30 @@ The best concept selected is Design 1
 |Design No.|Objectives|Score|Justification|
 |----------|----------|-----|-------------|
 |1|Asthetics| | |
-|1|Safety| |  |  |
+|1|Safety|+|Since it has a button at the back of tail it would be comfortable to switch it ON/OFF without getting stinged but when compared to other models which have wireless mode of  switching ON/OFF it is  less  reliable.|
 |1|Fully Automatic & wireless| | |
 |1|Free Motion| | |
-|1|Sensing & Stinging| | | |
-|1|Cost| | | |
+|1|Sensing & Stinging|  | |
+|1|Cost| | | 
 |1|Portable| | |
 |----------|----------|-----|-------------|
 |----------|----------|-----|-------------|
-|1|Asthetics| | |
-|1|Safety| |  |  |
-|1|Fully Automatic & wireless| | |
-|1|Free Motion| | |
-|1|Sensing & Stinging| | | |
-|1|Cost| | | |
-|1|Portable| | |
+|2|Asthetics| | |
+|2|Safety|-|Though it has wireless mode of  switching ON/OFF IR remote has a very short range & should be operated in a particular direction for message transmission  |
+|2|Fully Automatic & wireless| | |
+|2|Free Motion| | |
+|2|Sensing & Stinging| | | |
+|2|Cost| | | |
+|2|Portable| | |
 |----------|----------|-----|-------------|
 |----------|----------|-----|-------------|
-|1|Asthetics| | |
-|1|Safety| |  |  |
-|1|Fully Automatic & wireless| | |
-|1|Free Motion| | |
-|1|Sensing & Stinging| | | |
-|1|Cost| | | |
-|1|Portable| | |
+|3|Asthetics| | |
+|3|Safety|Since bluetooth mode of message transmission comes unde|  |
+|3|Fully Automatic & wireless| | |
+|3|Free Motion| | |
+|3|Sensing & Stinging| | | |
+|3|Cost| | | |
+|3|Portable| | |
 |----------|----------|-----|-------------|
 
 # **Clustering of glass box**

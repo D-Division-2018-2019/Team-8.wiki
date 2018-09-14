@@ -107,11 +107,9 @@ The best concept selected is Design 1
 |Walking Unit |Energy|YES|NO|
 |Walking Unit |Spaceious|NO|YES|
 
-Walking needs energy which is given by the power supply unit.
-
-The robot should not stinging simply while walking so it needs a program.
-
-The sting(tail) in placed on the body.
+* Walking needs energy which is given by the power supply unit.
+* The robot should not stinging simply while walking so it needs a program.
+* The sting(tail) in placed on the body.
 
 
 |Unit|Interaction|Power supply Unit|Walking Unit|
@@ -121,11 +119,9 @@ The sting(tail) in placed on the body.
 |Stinging Unit |Energy|YES|NO|
 |Stinging Unit |Spaceious|NO|YES|
 
-The robot should not stinging simply while walking so it needs a program.
-
-The robot needs energy to sting which is given by the power supply unit.
-
-The sting(tail) in placed on the body.
+* The robot should not stinging simply while walking so it needs a program.
+* The robot needs energy to sting which is given by the power supply unit.
+* The sting(tail) in placed on the body.
 
 
 |Unit|Interaction|Walking Unit|Stinging Unit|
@@ -135,9 +131,8 @@ The sting(tail) in placed on the body.
 |Power Supply Unit |Energy|YES |YES |
 |Power Supply Unit |Spaceious|NO |NO |
 
-Energy should be given to the robot to walk.
-
-Energy should be given to the robot to sting. 
+* Energy should be given to the robot to walk.
+* Energy should be given to the robot to sting. 
 
 
 

@@ -73,10 +73,13 @@
 ## **PUGH Chart**
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
-|Wireless| | | | |
-|Aesthetics| | | | |
-|Automatic| | | | |
-|Portable| | | | |
+|Asthetics| | |DATUM| |
+|Safety| | |DATUM | |
+|Fully Automatic & Wireless| | |DATUM | |
+|Free Motion| | |DATUM | |
+|Sensing & Stinging| | |DATUM | |
+|Cost| | |DATUM | |
+|Portable| | |DATUM | |
 |+ Score| | | | |
 |- Score| | | | |
 |Total| | | | |

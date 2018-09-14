@@ -83,7 +83,7 @@ Considering D.Idea 3 as Datum,
 |Safety| + | - |DATUM | 0 |
 |Fully Automatic & Wireless|0 |0 |DATUM |0 |
 |Free Motion|++ |+ |DATUM |-- |
-|Sensing & Stinging||++ |- |DATUM |-- |
+|Sensing & Stinging|++ |- |DATUM |-- |
 |Cost| | |DATUM | |
 |Portable| | |DATUM | |
 |+ Score| | | | |
@@ -118,7 +118,7 @@ The best concept selected is Design 1
 |4|Safety| 0|Since bluetooth mode of message transmission comes under RF based transmission & are both wireless; Both are equally safe|
 |4|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
 |4|Free Motion|-- |Since Asthetics is the first priority; Using a wheel system destroys all the asthectic part of the robot. Also it can't run over sand/slippery surface|
-|4|Sensing & Stinging| | | |
+|4|Sensing & Stinging|--|The stinging mechanism described in design 4 requires more than 2 DC geared motors.Which makes the model lot bulkier  which we don't want. |
 |4|Cost| | | |
 |4|Portable| | |
 |----------|----------|-----|-------------|

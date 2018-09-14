@@ -60,6 +60,8 @@
 
 ## **Assign weightage for stated objectives:**
 
+(On the scale of10)
+
 |Objectives|Weightage|
 |----------|---------|
 |Asthetics|09 |
@@ -71,10 +73,12 @@
 |Portablility|02|
 
 ## **PUGH Chart**
+
+Considering D.Idea 3 as Datum,
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
 |Asthetics| | |DATUM| |
-|Safety| | |DATUM | |
+|Safety| + | ++ |DATUM | ++ |
 |Fully Automatic & Wireless| | |DATUM | |
 |Free Motion| | |DATUM | |
 |Sensing & Stinging| | |DATUM | |
@@ -90,20 +94,32 @@ The best concept selected is Design 1
 
 |Design No.|Objectives|Score|Justification|
 |----------|----------|-----|-------------|
-|2|Wireless| | |
-|2|Aesthetics| | |
-|2|Automatic| | |
-|2|Portable| | |
-| | | | |
-|3|Wireless| | |
-|3|Aesthetics| | |
-|3|Automatic| | |
-|3|Portable| | |
-| | | | |
-|4|Wireless| | |
-|4|Aesthetics| | |
-|4|Automatic| | |
-|4|Portable| | |
+|1|Asthetics| | |
+|1|Safety| |  |  |
+|1|Fully Automatic & wireless| | |
+|1|Free Motion| | |
+|1|Sensing & Stinging| | | |
+|1|Cost| | | |
+|1|Portable| | |
+|----------|----------|-----|-------------|
+|----------|----------|-----|-------------|
+|1|Asthetics| | |
+|1|Safety| |  |  |
+|1|Fully Automatic & wireless| | |
+|1|Free Motion| | |
+|1|Sensing & Stinging| | | |
+|1|Cost| | | |
+|1|Portable| | |
+|----------|----------|-----|-------------|
+|----------|----------|-----|-------------|
+|1|Asthetics| | |
+|1|Safety| |  |  |
+|1|Fully Automatic & wireless| | |
+|1|Free Motion| | |
+|1|Sensing & Stinging| | | |
+|1|Cost| | | |
+|1|Portable| | |
+|----------|----------|-----|-------------|
 
 # **Clustering of glass box**
 

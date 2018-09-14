@@ -8,14 +8,14 @@
 * Button at the back of tail for Switching ON/OFF.
 * Klan's Mechanism for Locomotion.
 * Two Finger Mechanism for Claws.
-* Ultrasonic for Detection of Enemy/Prey/Obstacle
+* Ultrasonic sensor for Detection of Enemy/Prey/Obstacle
 
 
 ## **Design Idea 2:**
 
 ![p_20180911_172104_1](https://user-images.githubusercontent.com/42495415/45359541-7bdf3300-b5ea-11e8-939b-314150c66723.jpg)
 
-* Five bar link parallel mechanism for stinging.
+* Four bar link parallel mechanism for stinging.
 * IR based remote system for switching ON/OFF.
 * Jansen's mechanism for locomotion.
 * Parallel finger mechanism for claws.
@@ -83,7 +83,7 @@ Considering D.Idea 3 as Datum,
 |Safety| + | - |DATUM | 0 |
 |Fully Automatic & Wireless|0 |0 |DATUM |0 |
 |Free Motion|++ |+ |DATUM |-- |
-|Sensing & Stinging| | |DATUM | |
+|Sensing & Stinging||++ |0 |DATUM |-- |
 |Cost| | |DATUM | |
 |Portable| | |DATUM | |
 |+ Score| | | | |
@@ -100,7 +100,7 @@ The best concept selected is Design 1
 |1|Safety|+|Since it has a button at the back of tail it would be comfortable to switch it ON/OFF without getting stinged but when compared to other models which have wireless mode of  switching ON/OFF it is  less  reliable.|
 |1|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
 |1|Free Motion|++ |Klan's mechanism is used widely and reliable; There are only 2 DC geared motors used  |
-|1|Sensing & Stinging|  | |
+|1|Sensing & Stinging|++|Though sensors are equally capable but the  criss-cross stinging mechanism is very fast and accurate than the C-shaped with DC geared motor|
 |1|Cost| | | 
 |1|Portable| | |
 |----------|----------|-----|-------------|
@@ -108,7 +108,7 @@ The best concept selected is Design 1
 |2|Asthetics| | |
 |2|Safety|-|Though it has wireless mode of  switching ON/OFF IR remote has a very short range & should be operated in a particular direction for message transmission  |
 |2|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
-|2|Free Motion|+ |Jansen's mechanism a little bit more complicated than klan's mechanism but still good than six legged wherein it is lot slower.|
+|2|Free Motion|+ |Jansen's mechanism a little bit more complicated than klan's mechanism but still good than six legged wherein it is lot slower & rugged.|
 |2|Sensing & Stinging| | | |
 |2|Cost| | | |
 |2|Portable| | |
@@ -117,7 +117,7 @@ The best concept selected is Design 1
 |3|Asthetics| | |
 |3|Safety| 0|Since bluetooth mode of message transmission comes under RF based transmission & are both wireless; Both are equally safe|
 |3|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
-|3|Free Motion|-- |Since Asthetics is the first priority; Using a wheel system destroys all the asthectic part of the robot  |
+|3|Free Motion|-- |Since Asthetics is the first priority; Using a wheel system destroys all the asthectic part of the robot. Also it can't run over sand/slippery surface|
 |3|Sensing & Stinging| | | |
 |3|Cost| | | |
 |3|Portable| | |

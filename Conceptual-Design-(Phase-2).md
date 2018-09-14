@@ -43,10 +43,20 @@
 
 ## **Below are the identified and prioritised Objectives:**
 
-1.	Wireless
-2.	Aesthetics
-3.	Automatic
-4.	Portable
+1.Asthetics
+
+2.Safety(while switching off)
+
+3.Fully Automatic & Wireless
+
+4.a.Free Motion
+
+4.b.Sensing & Stinging
+
+5.Cost
+
+6.Portability
+
 
 ## **Assign weightage for stated objectives:**
 

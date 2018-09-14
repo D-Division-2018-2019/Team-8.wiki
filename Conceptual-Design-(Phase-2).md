@@ -62,10 +62,13 @@
 
 |Objectives|Weightage|
 |----------|---------|
-|Wireless|8|
-|Aesthetics|7|
-|Automatic|5|
-|Portable|3|
+|Asthetics|09 |
+|Safety| 07|
+|Fully Automatic & Wireless|06|
+|Free Motion|05|
+|Sensing & Stinging|05 |
+|Cost|03|
+|Portablility|02|
 
 ## **PUGH Chart**
 |Objectives|Design 1|Design 2|Design 3|Design 4|

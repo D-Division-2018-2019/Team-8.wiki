@@ -106,6 +106,7 @@ The best concept selected is Design 1
 |Walking Unit|Data|NO|YES|
 |Walking Unit |Energy|YES|NO|
 |Walking Unit |Spaceious|NO|YES|
+
 Walking needs energy which is given by the power supply unit.
 The robot should not stinging simply while walking so it needs a program.
 The sting(tail) in placed on the body.
@@ -117,9 +118,11 @@ The sting(tail) in placed on the body.
 |Stinging Unit|Data|NO|YES|
 |Stinging Unit |Energy|YES|NO|
 |Stinging Unit |Spaceious|NO|YES|
+
 The robot should not stinging simply while walking so it needs a program.
 The robot needs energy to sting which is given by the power supply unit.
 The sting(tail) in placed on the body.
+
 
 |Unit|Interaction|Walking Unit|Stinging Unit|
 |----|-----------|------------|-------------|
@@ -127,6 +130,7 @@ The sting(tail) in placed on the body.
 |Power Supply Unit |Data|NO|NO|
 |Power Supply Unit |Energy|YES |YES |
 |Power Supply Unit |Spaceious|NO |NO |
+
 energy should be given to the robot to walk.
 energy should be given to the robot to sting. 
 

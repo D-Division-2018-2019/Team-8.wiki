@@ -43,81 +43,53 @@
 
 ## **Below are the identified and prioritised Objectives:**
 
-1.Asthetics.
+1.	Wireless
+2.	Aesthetics
+3.	Automatic
+4.	Portable
 
-2.Safety (while switching OFF).
+## **Assign weightage for stated objectives:**
 
-3.Motion of Bot (with minimal complication).
-
-4.Sensing and Stinging.
-
-5.Cost.
-
-6.Portability.
-
-## **Assigning the weightage for the stated Objectives:**
-
-[0<=weightage<=10]
-
-|OBJECTIVES|WEIGHTAGE|
+|Objectives|Weightage|
 |----------|---------|
-|Asthetics|09|
-|Safety|08 |
-|Motion|07 |
-|Sensing & Stinging|06 |
-|Cost|03 |
-|Portability|02 |
+|Wireless|8|
+|Aesthetics|7|
+|Automatic|5|
+|Portable|3|
 
-## **PUGH Chart:**
-
-Considering Design Idea 3 as Datum:
-
-
-|Objectives|D.Idea 1|D.Idea 2|D.Idea 3|D.Idea 4|
+## **PUGH Chart**
+|Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
-|Asthetics| 0 | 0 |DATUM | 0 |
-|Safety| 0 | 0 |DATUM | - |
-|Motion| - | - |DATUM | + |
-|Sensing & Stinging| - | - |DATUM | - | 
-|Cost| - | - |DATUM | 0 |
-|Portability| 0 | 0 |DATUM | + |
-|**Score+**| 0 | 0 | - | 9 |
-|**Score-**| -16 | -16 | - | -15  |
-|**Total**| -18| -18 | - | -6 |
+|Wireless| | | | |
+|Aesthetics| | | | |
+|Automatic| | | | |
+|Portable| | | | |
+|+ Score| | | | |
+|- Score| | | | |
+|Total| | | | |
 
-The Best Concept selected is **Design Idea 3**
-***
+The best concept selected is Design 1
 
 ## **Justification**
 
-### Design Idea 1:
+|Design No.|Objectives|Score|Justification|
+|----------|----------|-----|-------------|
+|2|Wireless| | |
+|2|Aesthetics| | |
+|2|Automatic| | |
+|2|Portable| | |
+| | | | |
+|3|Wireless| | |
+|3|Aesthetics| | |
+|3|Automatic| | |
+|3|Portable| | |
+| | | | |
+|4|Wireless| | |
+|4|Aesthetics| | |
+|4|Automatic| | |
+|4|Portable| | |
 
-|Objective|Score given|Justification|
-|---------|-----------|-------------|
-|Asthetics| 0 | |
-|Safety|0 |Since both are wireless both are safe| 
-|Motion|- |The D.Idea 1 has a motion which includes Klan's mechanism; Which is lot complicated to practically design when compared to Six-legged mechanism| 
-|Sensing & Stinging|- |The D.Idea 1 includes laser sensor which is does the same work as ultrasonic sensor does, but its a lot costlier; Also the Criss-Cross mechanism for stinging is not reliable since it may break at any point of time.| 
-|Cost|- |The Laser senor,Klan's mechanism and the criss-cross arrangement are a bit on the expensive side especially the laser sensor.|
-|Portability|0 |Since both have delicate walking mechanisms there is no difference in portability
+# **Clustering of glass box**
 
-### Design Idea 2:
 
-|Objective|Score given|Justification|
-|---------|-----------|-------------|
-|Safety|0 | 
-|Motion|- | 
-|Sensing & Stinging|- | 
-|Cost|- | 
-|Portability|0 | 
-
-### Design Idea 4:
-
-|Objective|Score given|Justification|
-|---------|-----------|-------------|
-|Safety|- | 
-|Motion|+ | 
-|Sensing & Stinging|- | 
-|Cost|0 | 
-|Portability|+ | 
 

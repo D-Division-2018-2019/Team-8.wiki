@@ -83,7 +83,7 @@ Considering D.Idea 3 as Datum,
 |Safety| + | - |DATUM | 0 |
 |Fully Automatic & Wireless|0 |0 |DATUM |0 |
 |Free Motion|++ |+ |DATUM |-- |
-|Sensing & Stinging||++ |0 |DATUM |-- |
+|Sensing & Stinging||++ |- |DATUM |-- |
 |Cost| | |DATUM | |
 |Portable| | |DATUM | |
 |+ Score| | | | |
@@ -109,18 +109,18 @@ The best concept selected is Design 1
 |2|Safety|-|Though it has wireless mode of  switching ON/OFF IR remote has a very short range & should be operated in a particular direction for message transmission  |
 |2|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
 |2|Free Motion|+ |Jansen's mechanism a little bit more complicated than klan's mechanism but still good than six legged wherein it is lot slower & rugged.|
-|2|Sensing & Stinging| | | |
+|2|Sensing & Stinging|-|In both designs the stinging mechanisms are good as such.But the Laser sensor used in design 1 is lot  costlier . |
 |2|Cost| | | |
 |2|Portable| | |
 |----------|----------|-----|-------------|
 |----------|----------|-----|-------------|
-|3|Asthetics| | |
-|3|Safety| 0|Since bluetooth mode of message transmission comes under RF based transmission & are both wireless; Both are equally safe|
-|3|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
-|3|Free Motion|-- |Since Asthetics is the first priority; Using a wheel system destroys all the asthectic part of the robot. Also it can't run over sand/slippery surface|
-|3|Sensing & Stinging| | | |
-|3|Cost| | | |
-|3|Portable| | |
+|4|Asthetics| | |
+|4|Safety| 0|Since bluetooth mode of message transmission comes under RF based transmission & are both wireless; Both are equally safe|
+|4|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
+|4|Free Motion|-- |Since Asthetics is the first priority; Using a wheel system destroys all the asthectic part of the robot. Also it can't run over sand/slippery surface|
+|4|Sensing & Stinging| | | |
+|4|Cost| | | |
+|4|Portable| | |
 |----------|----------|-----|-------------|
 
 # **Clustering of glass box**

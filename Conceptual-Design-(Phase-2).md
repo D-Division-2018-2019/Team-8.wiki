@@ -43,15 +43,17 @@
 
 ## **Below are the identified and prioritised Objectives:**
 
-1.Safety (while switching OFF).
+1.Asthetics.
 
-2.Motion of Bot (with minimal complication).
+2.Safety (while switching OFF).
 
-3.Sensing and Stinging.
+3.Motion of Bot (with minimal complication).
 
-4.Cost.
+4.Sensing and Stinging.
 
-5.Portability.
+5.Cost.
+
+6.Portability.
 
 ## **Assigning the weightage for the stated Objectives:**
 
@@ -59,7 +61,8 @@
 
 |OBJECTIVES|WEIGHTAGE|
 |----------|---------|
-|Safety|09 |
+|Asthetics|09|
+|Safety|08 |
 |Motion|07 |
 |Sensing & Stinging|06 |
 |Cost|03 |
@@ -72,6 +75,7 @@ Considering Design Idea 3 as Datum:
 
 |Objectives|D.Idea 1|D.Idea 2|D.Idea 3|D.Idea 4|
 |----------|--------|--------|--------|--------|
+|Asthetics| 0 | 0 |DATUM | 0 |
 |Safety| 0 | 0 |DATUM | - |
 |Motion| - | - |DATUM | + |
 |Sensing & Stinging| - | - |DATUM | - | 
@@ -90,6 +94,7 @@ The Best Concept selected is **Design Idea 3**
 
 |Objective|Score given|Justification|
 |---------|-----------|-------------|
+|Asthetics| 0 | |
 |Safety|0 |Since both are wireless both are safe| 
 |Motion|- |The D.Idea 1 has a motion which includes Klan's mechanism; Which is lot complicated to practically design when compared to Six-legged mechanism| 
 |Sensing & Stinging|- |The D.Idea 1 includes laser sensor which is does the same work as ultrasonic sensor does, but its a lot costlier; Also the Criss-Cross mechanism for stinging is not reliable since it may break at any point of time.| 

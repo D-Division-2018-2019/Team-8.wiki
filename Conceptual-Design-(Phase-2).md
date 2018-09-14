@@ -81,8 +81,8 @@ Considering D.Idea 3 as Datum,
 |----------|--------|--------|--------|--------|
 |Asthetics| | |DATUM| |
 |Safety| + | - |DATUM | 0 |
-|Fully Automatic & Wireless| | |DATUM | |
-|Free Motion| | |DATUM | |
+|Fully Automatic & Wireless|0 |0 |DATUM |0 |
+|Free Motion|++ |+ |DATUM |-- |
 |Sensing & Stinging| | |DATUM | |
 |Cost| | |DATUM | |
 |Portable| | |DATUM | |
@@ -98,8 +98,8 @@ The best concept selected is Design 1
 |----------|----------|-----|-------------|
 |1|Asthetics| | |
 |1|Safety|+|Since it has a button at the back of tail it would be comfortable to switch it ON/OFF without getting stinged but when compared to other models which have wireless mode of  switching ON/OFF it is  less  reliable.|
-|1|Fully Automatic & wireless| | |
-|1|Free Motion| | |
+|1|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
+|1|Free Motion|++ |Klan's mechanism is used widely and reliable; There are only 2 DC geared motors used  |
 |1|Sensing & Stinging|  | |
 |1|Cost| | | 
 |1|Portable| | |
@@ -107,17 +107,17 @@ The best concept selected is Design 1
 |----------|----------|-----|-------------|
 |2|Asthetics| | |
 |2|Safety|-|Though it has wireless mode of  switching ON/OFF IR remote has a very short range & should be operated in a particular direction for message transmission  |
-|2|Fully Automatic & wireless| | |
-|2|Free Motion| | |
+|2|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
+|2|Free Motion|+ |Jansen's mechanism a little bit more complicated than klan's mechanism but still good than six legged wherein it is lot slower.|
 |2|Sensing & Stinging| | | |
 |2|Cost| | | |
 |2|Portable| | |
 |----------|----------|-----|-------------|
 |----------|----------|-----|-------------|
 |3|Asthetics| | |
-|3|Safety|Since bluetooth mode of message transmission comes unde|  |
-|3|Fully Automatic & wireless| | |
-|3|Free Motion| | |
+|3|Safety| 0|Since bluetooth mode of message transmission comes under RF based transmission & are both wireless; Both are equally safe|
+|3|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
+|3|Free Motion|-- |Since Asthetics is the first priority; Using a wheel system destroys all the asthectic part of the robot  |
 |3|Sensing & Stinging| | | |
 |3|Cost| | | |
 |3|Portable| | |

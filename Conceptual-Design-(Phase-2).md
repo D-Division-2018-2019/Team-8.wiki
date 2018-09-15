@@ -120,7 +120,7 @@ The best concept selected is Design 1
 # **Clustering of glass box**
 
 
-![glass box1](https://user-images.githubusercontent.com/42495415/45550173-bf82a880-b847-11e8-8f3f-5a6d42b9a5c9.png)
+![glass box1](https://user-images.githubusercontent.com/42495415/45581644-b7fee600-b8bf-11e8-8f7e-f92dad8e750b.png)
 
 ## **Identifying the sub-systems**
 * Walking Unit

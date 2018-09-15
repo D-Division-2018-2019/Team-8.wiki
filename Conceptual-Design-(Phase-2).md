@@ -83,9 +83,9 @@ Considering D.Idea 3 as Datum,
 |Free Motion|++ |+ |DATUM |-- |
 |Sensing & Stinging|++ |- |DATUM |-- |
 |Portable|+ |0 |DATUM |0 |
-|+ Score| | | | |
-|- Score| | | | |
-|Total| | | | |
+|+ Score|29 |5 |DATUM |0 |
+|- Score|0 |-12 |DATUM|-20 |
+|Total|29 |-7 |DATUM |-20 |
 
 The best concept selected is Design 1
 

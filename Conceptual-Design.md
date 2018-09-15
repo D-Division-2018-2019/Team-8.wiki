@@ -80,10 +80,10 @@ list the tasks(actions performed by user)associated with each of the functions:
 ## Design 1:
 
 * Criss-Cross arrangement for Stinging.
-* RF sensor for Switch ON/OFF.
+* Button at the back of tail for Switching ON/OFF.
 * Klan's Mechanism for Locomotion.
 * Two Finger Mechanism for Claws.
-* Laser Sensor for Detection of Enemy/Prey/Obstacle.
+* Ultrasonic sensor for Detection of Enemy/Prey/Obstacle
 
 ![scorpion design1](https://user-images.githubusercontent.com/42495415/45581965-580b3e00-b8c5-11e8-814f-b8dd67e32ffc.jpg)
 
@@ -93,11 +93,11 @@ The figure shows the side view of the bot.Here we have used criss-cross mechanis
 
 ## Design 2:
 
-* Five bar link parallel mechanism for stinging.
+* Four bar link parallel mechanism for stinging.
 * IR based remote system for switching ON/OFF.
-* Jansen's  mechanism for locomotion.
+* Jansen's mechanism for locomotion.
 * Parallel finger mechanism for claws.
-* IR Sensor for detection of Enemy/Prey.
+* Laser Sensor for detection of Enemy/Prey.
 
 ![scorpion design2](https://user-images.githubusercontent.com/42495415/45581966-5f324c00-b8c5-11e8-82ba-dbf871c72f2f.jpg)
 [Design 2]
@@ -107,10 +107,10 @@ The figure shows a side view of the bot where four legs on one side are run by J
 ## Design 3:
 
 * Six-legged mechanism for motion.
-* Bluetooth for switch ON/OFF.
-* Ultrasonic Sensor for Detection of Enemy/Prey.
+* Bluetooth sensor for switch ON/OFF.
+* IR Sensor for Detection of Enemy/Prey.
 * C-shaped arm attached to the base with servo motor.
-* Two finger gripper for claws.
+* Two finger gripper for claws
 
 ![scorpion desing3](https://user-images.githubusercontent.com/42495415/45581969-678a8700-b8c5-11e8-83a1-d85cc9111a58.jpg)
 [Design 3]
@@ -123,7 +123,7 @@ The figure shows an aerial view of the bot. On the base plates there are three t
 ## Design 4:
 
 * Servo Motors at each point of rotation of C-shaped arm for stinging.
-* Button at tail-end for switching ON/OFF.
+* RF based sensor for switching ON/OFF.
 * Proximity sensor for detection of Enemy/Prey.
 * Wheels at the base for locomotion.
 * Two finger gripper for claws.

@@ -44,21 +44,3 @@
 * Energy should be given to the robot to walk.
 * Energy should be given to the robot to sting. 
 
-## **Flow Chart**
-
-Flow chart for functions:
-
-
-
-
-
-Flow chart for Sub-Systems
-
-
-
-
-
-
-
-
-

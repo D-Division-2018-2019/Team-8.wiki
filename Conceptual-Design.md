@@ -85,8 +85,7 @@ list the tasks(actions performed by user)associated with each of the functions:
 * Two Finger Mechanism for Claws.
 * Laser Sensor for Detection of Enemy/Prey/Obstacle.
 
-![](https://user-images.githubusercontent.com/42506931/45252295-a3779680-b371-11e8-9e0d-dc6f6d270cbf.jpg)
-[Design 1]
+![scorpion design1](https://user-images.githubusercontent.com/42495415/45581965-580b3e00-b8c5-11e8-814f-b8dd67e32ffc.jpg)
 
 
 
@@ -100,7 +99,7 @@ The figure shows the side view of the bot.Here we have used criss-cross mechanis
 * Parallel finger mechanism for claws.
 * IR Sensor for detection of Enemy/Prey.
 
-![p_20180911_172104_1](https://user-images.githubusercontent.com/42495415/45359541-7bdf3300-b5ea-11e8-939b-314150c66723.jpg)
+![scorpion design2](https://user-images.githubusercontent.com/42495415/45581966-5f324c00-b8c5-11e8-82ba-dbf871c72f2f.jpg)
 [Design 2]
 
 The figure shows a side view of the bot where four legs on one side are run by Jansen's method and the stinging is controlled by a five bar link parallel mechanism. To avoid stinging of the bot during Switching OFF IR based system is used for switching ON/OFF. Also parallel finger mechanism is used as claws.  
@@ -113,7 +112,7 @@ The figure shows a side view of the bot where four legs on one side are run by J
 * C-shaped arm attached to the base with servo motor.
 * Two finger gripper for claws.
 
-![](https://user-images.githubusercontent.com/42506931/45252196-63fc7a80-b370-11e8-9620-c7ed982a5a7c.jpg)
+![scorpion desing3](https://user-images.githubusercontent.com/42495415/45581969-678a8700-b8c5-11e8-83a1-d85cc9111a58.jpg)
 [Design 3]
 
 The figure shows an aerial view of the bot. On the base plates there are three thin metal plates. The three metal plates are linked as shown in the figure. The central plate is linked with a stepper motor such that an alternate backward and forward motion is produced when the motor is switched ON.This alternate motion causes all the legs on both sides to move so that the bot has some motion. Two finger mechanism is used for claws. Also to avoid stinging during turning OFF the bot, we have used bluetooth module for turning ON/OFF.Ultrasonic sensors in the front is used for detection purposes.Also  C-shaped arm attached to the base with servo motor is used in stinging.
@@ -129,7 +128,7 @@ The figure shows an aerial view of the bot. On the base plates there are three t
 * Wheels at the base for locomotion.
 * Two finger gripper for claws.
 
-![scorpion design4](https://user-images.githubusercontent.com/42495415/45260631-01f05380-b40a-11e8-98e0-8798a93fe1a6.jpg)
+![scorpion design 4](https://user-images.githubusercontent.com/42495415/45581977-7e30de00-b8c5-11e8-8b02-d4de735fe3e0.jpg
 [Design 4]
 
 The figure shows the scorpion bot with 4 wheels at the base and the legs are dummy.The tail consists of servo motors at each point of rotation of the tail. Detection function is executed by proximity sensors and claws are represented by two finger mechanism. Also to avoid stinging during switching OFF, button is fixed at tail-end or the back of the bot.

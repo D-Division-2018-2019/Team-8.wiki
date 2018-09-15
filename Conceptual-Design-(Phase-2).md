@@ -82,7 +82,7 @@ Considering D.Idea 3 as Datum,
 |Fully Automatic & Wireless|0 |0 |DATUM |0 |
 |Free Motion|++ |+ |DATUM |-- |
 |Sensing & Stinging|++ |- |DATUM |-- |
-|Portable| | |DATUM | |
+|Portable|+ |0 |DATUM |0 |
 |+ Score| | | | |
 |- Score| | | | |
 |Total| | | | |
@@ -98,7 +98,7 @@ The best concept selected is Design 1
 |1|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
 |1|Free Motion|++ |Klan's mechanism is used widely and reliable; There are only 2 DC geared motors used  |
 |1|Sensing & Stinging|++|Though sensors are equally capable but the  criss-cross stinging mechanism is very fast and accurate than the C-shaped with DC geared motor| 
-|1|Portable| | |
+|1|Portable|+ |Since it doesn't has any of the remote controlled system it can be considered as a single system as can be carried without having the  |
 |----------|----------|-----|-------------|
 |----------|----------|-----|-------------|
 |2|Asthetics| | |

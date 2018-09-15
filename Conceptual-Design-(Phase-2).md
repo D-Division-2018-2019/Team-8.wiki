@@ -167,14 +167,14 @@ The best concept selected is Design 1
 Flow chart for functions:
 
 
-https://user-images.githubusercontent.com/42506931/45581996-f8f9f900-b8c5-11e8-83f3-a9d766809173.png
+![flow 1](https://user-images.githubusercontent.com/42506931/45581996-f8f9f900-b8c5-11e8-83f3-a9d766809173.png)
 
 
 Flow chart for Sub-Systems
 
 
-https://user-images.githubusercontent.com/42506931/45582004-09aa6f00-b8c6-11e8-8dd5-f2f30b1b7db0.png
 
+![flow 2](https://user-images.githubusercontent.com/42506931/45582004-09aa6f00-b8c6-11e8-8dd5-f2f30b1b7db0.png)
 
 
 

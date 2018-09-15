@@ -77,7 +77,7 @@ Considering D.Idea 3 as Datum,
 
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|--------|--------|
-|Asthetics| | |DATUM| |
+|Asthetics|0|0 |DATUM|0 |
 |Safety| + | - |DATUM | 0 |
 |Fully Automatic & Wireless|0 |0 |DATUM |0 |
 |Free Motion|++ |+ |DATUM |-- |
@@ -93,28 +93,28 @@ The best concept selected is Design 1
 
 |Design No.|Objectives|Score|Justification|
 |----------|----------|-----|-------------|
-|1|Asthetics| | |
+|1|Asthetics|0 |All the models can be externally covered by a a cover and hence asthetics can be same for all model  |
 |1|Safety|+|Since it has a button at the back of tail it would be comfortable to switch it ON/OFF without getting stinged but when compared to other models which have wireless mode of  switching ON/OFF it is  less  reliable.|
 |1|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
 |1|Free Motion|++ |Klan's mechanism is used widely and reliable; There are only 2 DC geared motors used  |
 |1|Sensing & Stinging|++|Though sensors are equally capable but the  criss-cross stinging mechanism is very fast and accurate than the C-shaped with DC geared motor| 
-|1|Portable|+ |Since it doesn't has any of the remote controlled system it can be considered as a single system as can be carried without having the  |
+|1|Portable|+ |Since it doesn't has any of the remote controlled system it can be considered as a single system as can be carried without losing any of the parts|
 |----------|----------|-----|-------------|
 |----------|----------|-----|-------------|
-|2|Asthetics| | |
+|2|Asthetics|0 |All the models can be externally covered by a a cover and hence asthetics can be same for all model |
 |2|Safety|-|Though it has wireless mode of  switching ON/OFF IR remote has a very short range & should be operated in a particular direction for message transmission  |
 |2|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
 |2|Free Motion|+ |Jansen's mechanism a little bit more complicated than klan's mechanism but still good than six legged wherein it is lot slower & rugged.|
 |2|Sensing & Stinging|-|In both designs the stinging mechanisms are good as such.But the Laser sensor used in design 1 is lot  costlier . |
-|2|Portable| | |
+|2|Portable|0 |Since its has a remote based system there is a possibility of losing the remote |
 |----------|----------|-----|-------------|
 |----------|----------|-----|-------------|
-|4|Asthetics| | |
+|4|Asthetics|0 |All the models can be externally covered by a a cover and hence asthetics can be same for all model |
 |4|Safety| 0|Since bluetooth mode of message transmission comes under RF based transmission & are both wireless; Both are equally safe|
 |4|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
 |4|Free Motion|-- |Since Asthetics is the first priority; Using a wheel system destroys all the asthectic part of the robot. Also it can't run over sand/slippery surface|
 |4|Sensing & Stinging|--|The stinging mechanism described in design 4 requires more than 2 DC geared motors.Which makes the model lot bulkier  which we don't want. |
-|4|Portable| | |
+|4|Portable|0 |Since its has a remote based system there is a possibility of losing the remote  |
 |----------|----------|-----|-------------|
 
 # **Clustering of glass box**
@@ -133,7 +133,7 @@ The best concept selected is Design 1
 |Walking Unit|Material|NO|NO|
 |Walking Unit|Data|NO|YES|
 |Walking Unit |Energy|YES|NO|
-|Walking Unit |Spaceious|NO|YES|
+|Walking Unit |Spatial|NO|YES|
 
 * Walking needs energy which is given by the power supply unit.
 * The robot should not stinging simply while walking so it needs a program.
@@ -145,7 +145,7 @@ The best concept selected is Design 1
 |Stinging Unit|Material|NO|NO|
 |Stinging Unit|Data|NO|YES|
 |Stinging Unit |Energy|YES|NO|
-|Stinging Unit |Spaceious|NO|YES|
+|Stinging Unit |Spatial|NO|YES|
 
 * The robot should not stinging simply while walking so it needs a program.
 * The robot needs energy to sting which is given by the power supply unit.
@@ -157,7 +157,7 @@ The best concept selected is Design 1
 |Power Supply Unit |Material|NO|NO|
 |Power Supply Unit |Data|NO|NO|
 |Power Supply Unit |Energy|YES |YES |
-|Power Supply Unit |Spaceious|NO |NO |
+|Power Supply Unit |Spatial|NO |NO |
 
 * Energy should be given to the robot to walk.
 * Energy should be given to the robot to sting. 

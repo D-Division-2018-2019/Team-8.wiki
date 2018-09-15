@@ -13,7 +13,7 @@
 
 ## **Design Idea 2:**
 
-![p_20180911_172104_1](https://user-images.githubusercontent.com/42495415/45359541-7bdf3300-b5ea-11e8-939b-314150c66723.jpg)
+![scorpion design2](https://user-images.githubusercontent.com/42495415/45581966-5f324c00-b8c5-11e8-82ba-dbf871c72f2f.jpg)
 
 * Four bar link parallel mechanism for stinging.
 * IR based remote system for switching ON/OFF.

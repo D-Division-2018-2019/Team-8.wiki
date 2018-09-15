@@ -53,9 +53,7 @@
 
 4.b.Sensing & Stinging
 
-5.Cost
-
-6.Portability
+5.Portability
 
 
 ## **Assign weightage for stated objectives:**
@@ -84,7 +82,6 @@ Considering D.Idea 3 as Datum,
 |Fully Automatic & Wireless|0 |0 |DATUM |0 |
 |Free Motion|++ |+ |DATUM |-- |
 |Sensing & Stinging|++ |- |DATUM |-- |
-|Cost| | |DATUM | |
 |Portable| | |DATUM | |
 |+ Score| | | | |
 |- Score| | | | |
@@ -100,8 +97,7 @@ The best concept selected is Design 1
 |1|Safety|+|Since it has a button at the back of tail it would be comfortable to switch it ON/OFF without getting stinged but when compared to other models which have wireless mode of  switching ON/OFF it is  less  reliable.|
 |1|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
 |1|Free Motion|++ |Klan's mechanism is used widely and reliable; There are only 2 DC geared motors used  |
-|1|Sensing & Stinging|++|Though sensors are equally capable but the  criss-cross stinging mechanism is very fast and accurate than the C-shaped with DC geared motor|
-|1|Cost| | | 
+|1|Sensing & Stinging|++|Though sensors are equally capable but the  criss-cross stinging mechanism is very fast and accurate than the C-shaped with DC geared motor| 
 |1|Portable| | |
 |----------|----------|-----|-------------|
 |----------|----------|-----|-------------|
@@ -110,7 +106,6 @@ The best concept selected is Design 1
 |2|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
 |2|Free Motion|+ |Jansen's mechanism a little bit more complicated than klan's mechanism but still good than six legged wherein it is lot slower & rugged.|
 |2|Sensing & Stinging|-|In both designs the stinging mechanisms are good as such.But the Laser sensor used in design 1 is lot  costlier . |
-|2|Cost| | | |
 |2|Portable| | |
 |----------|----------|-----|-------------|
 |----------|----------|-----|-------------|
@@ -119,7 +114,6 @@ The best concept selected is Design 1
 |4|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
 |4|Free Motion|-- |Since Asthetics is the first priority; Using a wheel system destroys all the asthectic part of the robot. Also it can't run over sand/slippery surface|
 |4|Sensing & Stinging|--|The stinging mechanism described in design 4 requires more than 2 DC geared motors.Which makes the model lot bulkier  which we don't want. |
-|4|Cost| | | |
 |4|Portable| | |
 |----------|----------|-----|-------------|
 

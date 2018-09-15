@@ -23,7 +23,7 @@
 
 ## **Design Idea 3:**
 
-![](https://user-images.githubusercontent.com/42506931/45252196-63fc7a80-b370-11e8-9620-c7ed982a5a7c.jpg)
+![scorpion desing3](https://user-images.githubusercontent.com/42495415/45581969-678a8700-b8c5-11e8-83a1-d85cc9111a58.jpg)
 
 * Six-legged mechanism for motion.
 * Bluetooth sensor for switch ON/OFF.

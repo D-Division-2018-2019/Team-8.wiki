@@ -2,6 +2,7 @@
 
 ## **Design Idea 1:**
 
+![scorpion design1](https://user-images.githubusercontent.com/42495415/45581965-580b3e00-b8c5-11e8-814f-b8dd67e32ffc.jpg)
 
 * Criss-Cross arrangement for Stinging.
 * Button at the back of tail for Switching ON/OFF.

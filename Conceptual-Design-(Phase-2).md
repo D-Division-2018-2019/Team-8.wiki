@@ -33,7 +33,7 @@
 
 ## **Design Idea 4:**
 
-![](https://user-images.githubusercontent.com/42495415/45260646-61e6fa00-b40a-11e8-9751-985f32dbd5de.jpg)
+![scorpion design 4](https://user-images.githubusercontent.com/42495415/45581977-7e30de00-b8c5-11e8-8b02-d4de735fe3e0.jpg)
 
 * Servo Motors at each point of rotation of C-shaped arm for stinging.
 * RF based sensor for switching ON/OFF.

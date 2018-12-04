@@ -85,7 +85,7 @@ list the tasks(actions performed by user)associated with each of the functions:
 * Two Finger Mechanism for Claws.
 * Ultrasonic sensor for Detection of Enemy/Prey/Obstacle
 
-![](https://github.com/D-Division-2018-2019/Team-8/issues/14#issue-387454711)
+![](https://user-images.githubusercontent.com/42506931/49469139-bc86cb00-f82c-11e8-8e31-77cd26260660.jpeg)
 
 
 The figure shows the side view of the bot.Here we have used criss-cross mechanism for stinging which we had seen in YouTube.It consists of criss-cross arrangement that expands and contracts linearly. Also we have considered RF sensors for switching ON/OFF so that we don't have to touch the bot or else it will sting. We have used klan's mechanism for motion of the bot.

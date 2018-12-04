@@ -8,6 +8,6 @@
 
 # Flow Chart
 
-![](![sprint 1](https://user-images.githubusercontent.com/42506931/46901391-a44f9b00-ced0-11e8-9d42-4e27db719a14.jpg))
+![sprint1](https://user-images.githubusercontent.com/42495415/49450658-7cf7b900-f803-11e8-8d64-4fada4a05740.jpg)
 
 

@@ -2,13 +2,13 @@
 
 ## **Design Idea 1:**
 
-![scorpion design1](https://user-images.githubusercontent.com/42495415/45581965-580b3e00-b8c5-11e8-814f-b8dd67e32ffc.jpg)
+![](![whatsapp image 2018-12-04 at 5 58 36 pm](https://user-images.githubusercontent.com/42506931/49469139-bc86cb00-f82c-11e8-8e31-77cd26260660.jpeg))
 
 * Criss-Cross arrangement for Stinging.
 * Button at the back of tail for Switching ON/OFF.
 * Klan's Mechanism for Locomotion.
 * Two Finger Mechanism for Claws.
-* Ultrasonic sensor for Detection of Enemy/Prey/Obstacle
+* IR sensor for Detection of Enemy/Prey/Obstacle
 
 
 ## **Design Idea 2:**
@@ -95,7 +95,7 @@ The best concept selected is Design 1
 |----------|----------|-----|-------------|
 |1|Asthetics|0 |All the models can be externally covered by a a cover and hence asthetics can be same for all model  |
 |1|Safety|+|Since it has a button at the back of tail it would be comfortable to switch it ON/OFF without getting stinged but when compared to other models which have wireless mode of  switching ON/OFF it is  less  reliable.|
-|1|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
+|1|Fully Automatic |0 |All models are fully automatic and wireless. |
 |1|Free Motion|++ |Klan's mechanism is used widely and reliable; There are only 2 DC geared motors used  |
 |1|Sensing & Stinging|++|Though sensors are equally capable but the  criss-cross stinging mechanism is very fast and accurate than the C-shaped with DC geared motor| 
 |1|Portable|+ |Since it doesn't has any of the remote controlled system it can be considered as a single system as can be carried without losing any of the parts|
@@ -103,7 +103,7 @@ The best concept selected is Design 1
 |----------|----------|-----|-------------|
 |2|Asthetics|0 |All the models can be externally covered by a a cover and hence asthetics can be same for all model |
 |2|Safety|-|Though it has wireless mode of  switching ON/OFF IR remote has a very short range & should be operated in a particular direction for message transmission  |
-|2|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
+|2|Fully Automatic |0 |All models are fully automatic and wireless. |
 |2|Free Motion|+ |Jansen's mechanism a little bit more complicated than klan's mechanism but still good than six legged wherein it is lot slower & rugged.|
 |2|Sensing & Stinging|-|In both designs the stinging mechanisms are good as such.But the Laser sensor used in design 1 is lot  costlier . |
 |2|Portable|0 |Since its has a remote based system there is a possibility of losing the remote |
@@ -111,7 +111,7 @@ The best concept selected is Design 1
 |----------|----------|-----|-------------|
 |4|Asthetics|0 |All the models can be externally covered by a a cover and hence asthetics can be same for all model |
 |4|Safety| 0|Since bluetooth mode of message transmission comes under RF based transmission & are both wireless; Both are equally safe|
-|4|Fully Automatic & wireless|0 |All models are fully automatic and wireless. |
+|4|Fully Automatic |0 |All models are fully automatic and wireless. |
 |4|Free Motion|-- |Since Asthetics is the first priority; Using a wheel system destroys all the asthectic part of the robot. Also it can't run over sand/slippery surface|
 |4|Sensing & Stinging|--|The stinging mechanism described in design 4 requires more than 2 DC geared motors.Which makes the model lot bulkier  which we don't want. |
 |4|Portable|0 |Since its has a remote based system there is a possibility of losing the remote  |

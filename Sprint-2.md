@@ -20,4 +20,6 @@
 
 ## Claws
 
+![gripper](https://user-images.githubusercontent.com/42495415/49458443-cdc2de00-f812-11e8-92c9-08a3904b3883.PNG)
+
 ## Sting

@@ -35,4 +35,4 @@
 ![img_20181205_084817](https://user-images.githubusercontent.com/42495415/49488246-d0055680-f86b-11e8-94ed-dac8481ac86f.jpg)
 
 ## Sting
-![sting1](https://user-images.githubusercontent.com/42495415/49488515-f11a7700-f86c-11e8-9ec6-bcd4fd3f201c.jpg)
+![img_20181205_084810](https://user-images.githubusercontent.com/42495415/49488721-deed0880-f86d-11e8-890e-1fe0916bc56c.jpg)

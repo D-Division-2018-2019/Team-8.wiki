@@ -16,7 +16,7 @@
 ![fchart](https://user-images.githubusercontent.com/42495415/49451087-6a31b400-f804-11e8-858e-ce0553b65baf.jpg)
 
 # Linkage
-![](![screenshot 79](https://user-images.githubusercontent.com/42506931/49488960-efea4980-f86e-11e8-9331-0c72ef5db259.png))
+![screenshot 79](https://user-images.githubusercontent.com/42506931/49488960-efea4980-f86e-11e8-9331-0c72ef5db259.png)
 
 
 # 3-D Model

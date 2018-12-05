@@ -2,7 +2,7 @@
 
 ## **Design Idea 1:**
 
-![](![whatsapp image 2018-12-04 at 5 58 36 pm](https://user-images.githubusercontent.com/42506931/49469139-bc86cb00-f82c-11e8-8e31-77cd26260660.jpeg))
+![whatsapp image 2018-12-04 at 5 58 36 pm](https://user-images.githubusercontent.com/42506931/49469139-bc86cb00-f82c-11e8-8e31-77cd26260660.jpeg)
 
 * Criss-Cross arrangement for Stinging.
 * Button at the back of tail for Switching ON/OFF.

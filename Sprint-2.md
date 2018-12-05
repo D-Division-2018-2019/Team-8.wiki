@@ -24,6 +24,7 @@
 
 ## Sting
 
+![sting](https://user-images.githubusercontent.com/42495415/49488627-65edb100-f86d-11e8-9bac-516d6cf65ee4.PNG)
 
 # Building Phase
 

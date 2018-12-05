@@ -23,3 +23,12 @@
 ![gripper](https://user-images.githubusercontent.com/42495415/49458443-cdc2de00-f812-11e8-92c9-08a3904b3883.PNG)
 
 ## Sting
+
+
+# Building Phase
+
+
+## Claws
+
+
+![img_20181205_084817](https://user-images.githubusercontent.com/42495415/49488246-d0055680-f86b-11e8-94ed-dac8481ac86f.jpg)

@@ -9,7 +9,7 @@ However, it's direct application can be seen in SAR(Space Automated Robots) wher
 
 # Functions Of The Bug Bot:
 
-This bug bot moves in random motion until it finds an object. When it finds an object it stops its motion and stings the object. Also the claws should work simultaneously.
+This bug bot moves in random motion until it finds an object. When it finds an object it stops its motion and stings the object. Also the claws work simultaneously.
 
 # Drawbacks In the Existing Solution:
 

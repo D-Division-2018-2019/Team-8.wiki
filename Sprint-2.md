@@ -32,3 +32,7 @@
 
 
 ![img_20181205_084817](https://user-images.githubusercontent.com/42495415/49488246-d0055680-f86b-11e8-94ed-dac8481ac86f.jpg)
+
+## Sting
+
+![img_20181205_084810](https://user-images.githubusercontent.com/42495415/49488256-d85d9180-f86b-11e8-93ea-919dd17de0ef.jpg)
